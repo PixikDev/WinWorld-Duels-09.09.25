@@ -1,0 +1,2845 @@
+{
+  "Op": {
+    "name": "Op",
+    "displayed": {
+      "item": {
+        "==": "org.bukkit.inventory.ItemStack",
+        "v": 2586,
+        "type": "DIAMOND_SWORD",
+        "meta": {
+          "==": "ItemMeta",
+          "meta-type": "UNSPECIFIC",
+          "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Op\"}],\"text\":\"\"}",
+          "lore": [
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"Click to send\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"a duel request\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"with this kit!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission": false,
+    "arenaSpecific": false,
+    "characteristics": [ ],
+    "items": {
+      "INVENTORY": {
+        "0": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "FIRE_ASPECT": 2,
+                "DAMAGE_ALL": 6,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "BOW",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "ARROW_FIRE": 1,
+                "ARROW_INFINITE": 1,
+                "MENDING": 1,
+                "ARROW_DAMAGE": 6,
+                "DURABILITY": 2
+              },
+              "repair-cost": 15
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_CARROT",
+            "amount": 64
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_APPLE",
+            "amount": 48
+          }
+        },
+        "5": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENCHANTED_GOLDEN_APPLE",
+            "amount": 10
+          }
+        },
+        "6": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "amount": 7,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"aqua\",\"text\":\"Зелье Викинга\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Скорость III (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Сила III (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Огнестойкость (8:00)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Иссушение (0:10)\"},{\"italic\":false,\"color\":\"red\",\"text\":\"\"}],\"text\":\"\"}"
+              ],
+              "custom-model-data": 1879,
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "potion-type": "minecraft:water",
+              "custom-color": {
+                "==": "Color",
+                "RED": 255,
+                "BLUE": 232,
+                "GREEN": 255
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 5,
+                  "duration": 800,
+                  "amplifier": 2,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 1,
+                  "duration": 800,
+                  "amplifier": 2,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 12,
+                  "duration": 9600,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 20,
+                  "duration": 200,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "7": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "amount": 4,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"aqua\",\"text\":\"Снежок\"}],\"text\":\"\"}",
+              "custom-color": {
+                "==": "Color",
+                "RED": 0,
+                "BLUE": 25,
+                "GREEN": 51
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 2,
+                  "duration": 480,
+                  "amplifier": 2,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 4,
+                  "duration": 340,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 15,
+                  "duration": 480,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "8": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "amount": 7,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"color\":\"gold\",\"text\":\"Быстрее ветра\"}],\"text\":\"\"}",
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "custom-color": {
+                "==": "Color",
+                "RED": 255,
+                "BLUE": 255,
+                "GREEN": 255
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 25,
+                  "duration": 240,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "9": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ARROW"
+          }
+        },
+        "10": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TIPPED_ARROW",
+            "amount": 64,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_harming"
+            }
+          }
+        },
+        "11": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TIPPED_ARROW",
+            "amount": 16,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"white\",\"text\":\"Гравитационная стрела\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Левитация II (0:12)\"}],\"text\":\"\"}"
+              ],
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "custom-color": {
+                "==": "Color",
+                "RED": 234,
+                "BLUE": 240,
+                "GREEN": 235
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 25,
+                  "duration": 240,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "12": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "13": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "14": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "18": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SHOVEL",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "19": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TIPPED_ARROW",
+            "amount": 16,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"white\",\"text\":\"Стрела Шрека\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Тошнота (0:16)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Слепота (0:16)\"}],\"text\":\"\"}"
+              ],
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "custom-color": {
+                "==": "Color",
+                "RED": 255,
+                "BLUE": 5,
+                "GREEN": 125
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 9,
+                  "duration": 320,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 15,
+                  "duration": 320,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "20": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "21": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "22": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "23": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "27": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_PICKAXE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 7,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "28": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_AXE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 5,
+                "DAMAGE_ALL": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "29": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "30": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "31": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "32": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "EXPERIENCE_BOTTLE",
+            "amount": 64
+          }
+        },
+        "33": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "EXPERIENCE_BOTTLE",
+            "amount": 64
+          }
+        },
+        "34": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "EXPERIENCE_BOTTLE",
+            "amount": 64
+          }
+        },
+        "35": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "EXPERIENCE_BOTTLE",
+            "amount": 64
+          }
+        },
+        "36": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 4,
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 7
+            }
+          }
+        },
+        "37": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "38": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "39": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"Голова Виннера\"}],\"text\":\"\"}",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "VANISHING_CURSE": 1
+              },
+              "attribute-modifiers": {
+                "GENERIC_ARMOR": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 5.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.armor]",
+                    "slot": "HEAD",
+                    "uuid": "7103c096-f0f7-44cb-b54d-867cdacd60a9",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_ATTACK_DAMAGE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 1.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "HEAD",
+                    "uuid": "a2c69866-58dc-4e17-b993-1d18fa051b49",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_KNOCKBACK_RESISTANCE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 0.6,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.knockback_resistance]",
+                    "slot": "HEAD",
+                    "uuid": "9f120b56-fbb2-422c-90f0-8bc8fcc8ca1d",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 12.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "HEAD",
+                    "uuid": "f11bec87-0c31-4bf9-b9f4-8789e706dae3",
+                    "operation": 0
+                  }
+                ]
+              },
+              "internal": "H4sIAAAAAAAA/02PQVKDMBiFfzs6U9FNF94jDYLTGV10hGnDFLCFAsmuhWBLk1op1AYP4ngLL+DdzNLd+973Ns8AMOA22rVCvNRv5VZwAwydDrxutvx4Df2Gn5u25kcDAC76cJWsRMvhhysPsWyDiswTuSK25jhCIiTV4YHsE7V+JjaR2k/H9kyN/m2tZpVagprehu3n7VomaGYuBJ8uhrlcnkJnrFjsmmziDlmcYz9+xf6EIloRHGDX0r32+T3tlog5hfTx/IOmyY5VLqKpq0InkUFFz0GVY9r5HY28UZmhJ4Ab6JFCn7gc9Abyu/y8e7ejr99HwQD+APtywmUGAQAA"
+            }
+          }
+        },
+        "40": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"Голова Семи-Тарли\"}],\"text\":\"\"}",
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "attribute-modifiers": {
+                "GENERIC_ATTACK_DAMAGE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 2.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "OFF_HAND",
+                    "uuid": "68c6b541-9f60-461b-ba5f-776a89669835",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 6.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "OFF_HAND",
+                    "uuid": "7a8ca008-aea7-4d06-b2d7-10525aff8bf4",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_ARMOR": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 3.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.armor]",
+                    "slot": "OFF_HAND",
+                    "uuid": "c77fc290-6af1-485c-a4b8-da7d650c008f",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MOVEMENT_SPEED": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": -0.3,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]",
+                    "slot": "OFF_HAND",
+                    "uuid": "02cd3701-97d6-44dd-81c6-5079d657e211",
+                    "operation": 1
+                  }
+                ]
+              },
+              "internal": "H4sIAAAAAAAA/02PQU6DQBiFf402FT2GB5iGDKYLE5vSWCYdRuhAYXZtmYaBoRIKDRC9jUdw613c9xKydPdevvctngFgwMM6b7R+q94PSksDjCGVsqqVPN3BuJZt3VTyZADA1Rhuw61uJHzLjiARpSiJiN53jjV0vkaaOVn55BzDbjd3LKcY+HJmrbrpvy2utxusY5Ok4ug1uyJEK9PXculP9kVwZnaS036G3SJoGc/bmPtKZLqgNlGUUyx4olyb9i6PJ4KHSrwucNx7Ju3jdnBMtgkQzXQmMg+7fNExm6RsTqaHCD0D3MO1kwxHbj5GMvz9eRl9PZaftXW5APwBW9UOSQoBAAA="
+            }
+          }
+        }
+      },
+      "ARMOR": {
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"Голова Виннера\"}],\"text\":\"\"}",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "VANISHING_CURSE": 1
+              },
+              "attribute-modifiers": {
+                "GENERIC_ARMOR": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 5.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.armor]",
+                    "slot": "HEAD",
+                    "uuid": "7103c096-f0f7-44cb-b54d-867cdacd60a9",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_ATTACK_DAMAGE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 1.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "HEAD",
+                    "uuid": "a2c69866-58dc-4e17-b993-1d18fa051b49",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_KNOCKBACK_RESISTANCE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 0.6,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.knockback_resistance]",
+                    "slot": "HEAD",
+                    "uuid": "9f120b56-fbb2-422c-90f0-8bc8fcc8ca1d",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 12.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "HEAD",
+                    "uuid": "f11bec87-0c31-4bf9-b9f4-8789e706dae3",
+                    "operation": 0
+                  }
+                ]
+              },
+              "internal": "H4sIAAAAAAAA/02PQVKDMBiFfzs6U9FNF94jDYLTGV10hGnDFLCFAsmuhWBLk1op1AYP4ngLL+DdzNLd+973Ns8AMOA22rVCvNRv5VZwAwydDrxutvx4Df2Gn5u25kcDAC76cJWsRMvhhysPsWyDiswTuSK25jhCIiTV4YHsE7V+JjaR2k/H9kyN/m2tZpVagprehu3n7VomaGYuBJ8uhrlcnkJnrFjsmmziDlmcYz9+xf6EIloRHGDX0r32+T3tlog5hfTx/IOmyY5VLqKpq0InkUFFz0GVY9r5HY28UZmhJ4Ab6JFCn7gc9Abyu/y8e7ejr99HwQD+APtywmUGAQAA"
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 4,
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 7
+            }
+          }
+        }
+      }
+    }
+  },
+  "PvP": {
+    "name": "PvP",
+    "displayed": {
+      "item": {
+        "==": "org.bukkit.inventory.ItemStack",
+        "v": 2586,
+        "type": "DIAMOND_SWORD",
+        "meta": {
+          "==": "ItemMeta",
+          "meta-type": "UNSPECIFIC",
+          "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"PvP\"}],\"text\":\"\"}",
+          "lore": [
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"Click to send\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"a duel request\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"with this kit!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission": false,
+    "arenaSpecific": false,
+    "characteristics": [ ],
+    "items": {
+      "INVENTORY": {
+        "0": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "FIRE_ASPECT": 2,
+                "DAMAGE_ALL": 5,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "BOW",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "ARROW_FIRE": 1,
+                "ARROW_INFINITE": 1,
+                "MENDING": 1,
+                "ARROW_DAMAGE": 4,
+                "DURABILITY": 2
+              },
+              "repair-cost": 15
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_CARROT",
+            "amount": 64
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_APPLE",
+            "amount": 32
+          }
+        },
+        "5": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENCHANTED_GOLDEN_APPLE",
+            "amount": 2
+          }
+        },
+        "6": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "amount": 64,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_strength"
+            }
+          }
+        },
+        "7": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "amount": 64,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "8": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "amount": 64,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:long_fire_resistance"
+            }
+          }
+        },
+        "9": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ARROW"
+          }
+        },
+        "10": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TIPPED_ARROW",
+            "amount": 64,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_harming"
+            }
+          }
+        },
+        "18": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SHOVEL",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "19": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TIPPED_ARROW",
+            "amount": 64,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_harming"
+            }
+          }
+        },
+        "20": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "21": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "22": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "23": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "24": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "27": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_AXE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 5,
+                "DAMAGE_ALL": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "28": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "29": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "30": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "31": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "32": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "33": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "36": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 2,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        },
+        "37": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "38": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "39": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "40": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"italic\":false,\"extra\":[{\"bold\":true,\"color\":\"yellow\",\"text\":\"Пасхальное яйцо\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Когда во второй руке:\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"+2.5 к урону\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"yellow\",\"text\":\"+6.5 к стойкости\"}],\"text\":\"\"}"
+              ],
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "attribute-modifiers": {
+                "GENERIC_ARMOR": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 5.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.armor]",
+                    "slot": "OFF_HAND",
+                    "uuid": "879946ce-7fc6-552e-e75b-16dacc94452e",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_ATTACK_DAMAGE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 2.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "OFF_HAND",
+                    "uuid": "bfd1e310-3882-1a05-d227-1440f4474016",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 4.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "OFF_HAND",
+                    "uuid": "bb7830da-2dd2-856d-e699-0ab70e824f55",
+                    "operation": 0
+                  }
+                ]
+              },
+              "ItemFlags": [
+                "HIDE_ATTRIBUTES"
+              ],
+              "internal": "H4sIAAAAAAAA/02Pu07DMBhGfwpIJTDwKI7aBnVgqCiijmqHtE6aeOvFVS5OqdKkiTPyJgjxBl1ZECviFXgKZtyN7Ts6Z/kMAAOupmkp5WP+tI6lMMDQayvyIha7C2gXoi7KXOwMADhpw7k/l6WAg1A24kGEVoEtlwpbmtkUSQcn2xu88dXiDls40340sMaq/6/tFfNZT4YdO+Ibt1xkPhp3JlKMJuYy8/bOQ6hC5tW0IV3apBUdEuWwQU2z+y5n2KQZQWHimYSluuOJM8O6xRVnbi9M/IgO3eroaHN0RPHMjomy++sA3QJcQguv9JGzt9efz8M1eX/5+v3+OG09A/wBZBAgZAoBAAA="
+            }
+          }
+        }
+      },
+      "ARMOR": {
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 2,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "Classic": {
+    "name": "Classic",
+    "displayed": {
+      "item": {
+        "==": "org.bukkit.inventory.ItemStack",
+        "v": 2586,
+        "type": "DIAMOND_SWORD",
+        "meta": {
+          "==": "ItemMeta",
+          "meta-type": "UNSPECIFIC",
+          "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Classic\"}],\"text\":\"\"}",
+          "lore": [
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"Click to send\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"a duel request\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"with this kit!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission": false,
+    "arenaSpecific": false,
+    "characteristics": [ ],
+    "items": {
+      "INVENTORY": {
+        "0": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "KNOCKBACK": 2
+              }
+            }
+          }
+        },
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_APPLE",
+            "amount": 8
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "KNOCKBACK": 2
+              }
+            }
+          }
+        },
+        "36": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_BOOTS"
+          }
+        },
+        "37": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_LEGGINGS"
+          }
+        },
+        "38": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_CHESTPLATE"
+          }
+        },
+        "39": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_HELMET"
+          }
+        }
+      },
+      "ARMOR": {
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_HELMET"
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_CHESTPLATE"
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_LEGGINGS"
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_BOOTS"
+          }
+        }
+      }
+    }
+  },
+  "ReallyWorld 1": {
+    "name": "ReallyWorld 1",
+    "displayed": {
+      "item": {
+        "==": "org.bukkit.inventory.ItemStack",
+        "v": 2586,
+        "type": "DIAMOND_SWORD",
+        "meta": {
+          "==": "ItemMeta",
+          "meta-type": "UNSPECIFIC",
+          "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"ReallyWorld 1\"}],\"text\":\"\"}",
+          "lore": [
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"Click to send\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"a duel request\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"with this kit!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission": false,
+    "arenaSpecific": false,
+    "characteristics": [ ],
+    "items": {
+      "INVENTORY": {
+        "0": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "FIRE_ASPECT": 10,
+                "DAMAGE_ALL": 6,
+                "DURABILITY": 3,
+                "VANISHING_CURSE": 1
+              }
+            }
+          }
+        },
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_AXE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "display-name": "{\"text\":\"§6§lСекира\"}",
+              "enchants": {
+                "DIG_SPEED": 10,
+                "LOOT_BONUS_BLOCKS": 3,
+                "DURABILITY": 3,
+                "VANISHING_CURSE": 1
+              }
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SHOVEL",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "display-name": "{\"text\":\"§6§lЛопата §8Песочника\"}",
+              "enchants": {
+                "DIG_SPEED": 7,
+                "LOOT_BONUS_BLOCKS": 3,
+                "DURABILITY": 3,
+                "VANISHING_CURSE": 1
+              }
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "BOW",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Пушечка\"}],\"text\":\"\"}",
+              "enchants": {
+                "ARROW_FIRE": 1,
+                "ARROW_INFINITE": 1,
+                "MENDING": 1,
+                "ARROW_DAMAGE": 5,
+                "ARROW_KNOCKBACK": 5,
+                "DURABILITY": 2,
+                "VANISHING_CURSE": 1
+              }
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_APPLE",
+            "amount": 64
+          }
+        },
+        "5": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENCHANTED_GOLDEN_APPLE",
+            "amount": 3
+          }
+        },
+        "6": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"aqua\",\"text\":\"Зимняя Мощь\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Скорость II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Сила II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Огнестойкость (6:40)\"}],\"text\":\"\"}"
+              ],
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "custom-color": {
+                "==": "Color",
+                "RED": 189,
+                "BLUE": 189,
+                "GREEN": 189
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 1,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 5,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 12,
+                  "duration": 8000,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "7": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "8": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "18": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"aqua\",\"text\":\"Зимняя Мощь\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Скорость II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Сила II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Огнестойкость (6:40)\"}],\"text\":\"\"}"
+              ],
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "custom-color": {
+                "==": "Color",
+                "RED": 189,
+                "BLUE": 189,
+                "GREEN": 189
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 1,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 5,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 12,
+                  "duration": 8000,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "19": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"aqua\",\"text\":\"Зимняя Мощь\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Скорость II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Сила II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Огнестойкость (6:40)\"}],\"text\":\"\"}"
+              ],
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "custom-color": {
+                "==": "Color",
+                "RED": 189,
+                "BLUE": 189,
+                "GREEN": 189
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 1,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 5,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 12,
+                  "duration": 8000,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "20": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SPLASH_POTION",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"aqua\",\"text\":\"Зимняя Мощь\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Скорость II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Сила II (0:40)\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"blue\",\"text\":\"Огнестойкость (6:40)\"}],\"text\":\"\"}"
+              ],
+              "ItemFlags": [
+                "HIDE_POTION_EFFECTS"
+              ],
+              "custom-color": {
+                "==": "Color",
+                "RED": 189,
+                "BLUE": 189,
+                "GREEN": 189
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 1,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 5,
+                  "duration": 800,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                },
+                {
+                  "==": "PotionEffect",
+                  "effect": 12,
+                  "duration": 8000,
+                  "amplifier": 0,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "21": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"color\":\"gold\",\"text\":\"Быстрее ветра\"}],\"text\":\"\"}",
+              "custom-color": {
+                "==": "Color",
+                "RED": 255,
+                "BLUE": 255,
+                "GREEN": 255
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 25,
+                  "duration": 240,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "22": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "SHIELD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "TILE_ENTITY",
+              "display-name": "{\"italic\":false,\"extra\":[{\"text\":\"Цыганский щит\"}],\"text\":\"\"}",
+              "enchants": {
+                "THORNS": 10,
+                "VANISHING_CURSE": 1
+              },
+              "Unbreakable": true,
+              "Damage": 336,
+              "blockMaterial": "SHIELD"
+            }
+          }
+        },
+        "23": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "27": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"Тотем драконида\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Срабатывает, когда\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"лежит в инвентаре\"}],\"text\":\"\"}"
+              ],
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "PublicBukkitValues": {
+                "minecraft:draconid_totem": "DRACONID_TOTEM"
+              }
+            }
+          }
+        },
+        "28": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"Тотем драконида\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Срабатывает, когда\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"лежит в инвентаре\"}],\"text\":\"\"}"
+              ],
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "PublicBukkitValues": {
+                "minecraft:draconid_totem": "DRACONID_TOTEM"
+              }
+            }
+          }
+        },
+        "29": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"Тотем драконида\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Срабатывает, когда\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"лежит в инвентаре\"}],\"text\":\"\"}"
+              ],
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "PublicBukkitValues": {
+                "minecraft:draconid_totem": "DRACONID_TOTEM"
+              }
+            }
+          }
+        },
+        "30": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "31": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "display-name": "{\"italic\":false,\"extra\":[{\"text\":\"\"},{\"color\":\"gold\",\"text\":\"Быстрее ветра\"}],\"text\":\"\"}",
+              "custom-color": {
+                "==": "Color",
+                "RED": 255,
+                "BLUE": 255,
+                "GREEN": 255
+              },
+              "custom-effects": [
+                {
+                  "==": "PotionEffect",
+                  "effect": 25,
+                  "duration": 240,
+                  "amplifier": 1,
+                  "ambient": false,
+                  "has-particles": true,
+                  "has-icon": true
+                }
+              ]
+            }
+          }
+        },
+        "32": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "CHORUS_FRUIT",
+            "amount": 64
+          }
+        },
+        "33": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "36": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 4,
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 31
+            }
+          }
+        },
+        "37": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 7
+            }
+          }
+        },
+        "38": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        },
+        "39": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 15
+            }
+          }
+        },
+        "40": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"text\":\"§5§lПризрачный Шар\"}",
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "attribute-modifiers": {
+                "GENERIC_ATTACK_DAMAGE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 3.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "OFF_HAND",
+                    "uuid": "c271c427-0ed4-43dc-87e7-e6b16b5de823",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 6.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "OFF_HAND",
+                    "uuid": "fd4bfd6e-6d2b-4064-aec5-6bd22bdf9c06",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MOVEMENT_SPEED": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 0.2,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]",
+                    "slot": "OFF_HAND",
+                    "uuid": "41123e4b-91ff-4188-b443-5cb630366a69",
+                    "operation": 1
+                  }
+                ],
+                "GENERIC_ARMOR": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 4.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.armor]",
+                    "slot": "OFF_HAND",
+                    "uuid": "b4b62685-666d-45b2-a905-d5398ebe280d",
+                    "operation": 0
+                  }
+                ]
+              },
+              "internal": "H4sIAAAAAAAA/02PT06DQBxGfxptKnoMDzAFwXRhYlOUDukM0vJ3di2dCnSohEJxiN7GI7j1Lu57CVm6+17e23wKgAI3y10jxEv1ts0EV0DpV8mrOuOHKxjW/L1uKn5QAOBsCJfBSjQcvrm0EYtStIlskUhs9OwtkXBwXt7jfSDXU2zgoveziTGX43+tXq9CXcSanbK926yLAM21heCzxSgp/GMcuq0TkpZaLKN5opHO1WnutlR9Th0vHhHztaPWk0Y8/450VDge1pnld8RMJDN3koVEpd6kjdVYYzmWfYfo1B5vI/QAcA3neNMfufgY8OD353HwdVt+1sbpBPAHcweJlAoBAAA="
+            }
+          }
+        }
+      },
+      "ARMOR": {
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 15
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 7
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 4,
+                "MENDING": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 31
+            }
+          }
+        }
+      }
+    }
+  },
+  "ReallyWorld 2": {
+    "name": "ReallyWorld 2",
+    "displayed": {
+      "item": {
+        "==": "org.bukkit.inventory.ItemStack",
+        "v": 2586,
+        "type": "DIAMOND_SWORD",
+        "meta": {
+          "==": "ItemMeta",
+          "meta-type": "UNSPECIFIC",
+          "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"ReallyWorld 2\"}],\"text\":\"\"}",
+          "lore": [
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"Click to send\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"a duel request\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"with this kit!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission": false,
+    "arenaSpecific": false,
+    "characteristics": [ ],
+    "items": {
+      "INVENTORY": {
+        "0": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "FIRE_ASPECT": 2,
+                "DAMAGE_ALL": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_APPLE",
+            "amount": 16
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_CARROT",
+            "amount": 32
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "amount": 7,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_swiftness"
+            }
+          }
+        },
+        "36": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 3,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        },
+        "5": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "amount": 7,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:long_fire_resistance"
+            }
+          }
+        },
+        "37": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "6": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "amount": 7,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_strength"
+            }
+          }
+        },
+        "38": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "7": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "BOW",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "ARROW_FIRE": 1,
+                "ARROW_INFINITE": 1,
+                "MENDING": 1,
+                "ARROW_DAMAGE": 5,
+                "DURABILITY": 3
+              },
+              "repair-cost": 7
+            }
+          }
+        },
+        "39": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "8": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "40": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Шар Броненосца 1\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Проклятье утраты\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"Когда во второй руке:\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"  +4.0 к стойкости\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"  +3.0 к здоровью\"}],\"text\":\"\"}",
+                "{\"text\":\"\"}"
+              ],
+              "attribute-modifiers": {
+                "GENERIC_ARMOR": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 4.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.armor]",
+                    "slot": "OFF_HAND",
+                    "uuid": "2ec0e3d7-1407-4e04-95cb-8483fd78f826",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 3.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "OFF_HAND",
+                    "uuid": "689f9fc5-5997-40cb-b6cd-6db1873e74ff",
+                    "operation": 0
+                  }
+                ]
+              },
+              "ItemFlags": [
+                "HIDE_ENCHANTS",
+                "HIDE_ATTRIBUTES"
+              ],
+              "internal": "H4sIAAAAAAAA/02PMU7DMBhGfxCVSmDgKEalQRkYKAHVVp3QpE1iM7WNW8e1S5UmlJhzMLMyMiIkbsBxOAAZ2b6n95bPAXDgNF7XWt+Xj8tCCwecdm1FWRVidwzdSjxXdSl2DgAcdKGTzHQt4EM0BPFMojwjetFgt+VJjHSI1fYSb5JmfoNdbFo/vHZHjfev7VeztK9Zj0i+Gddzk6BRL9JiGJ0vzPSJqykK08hQi1FguAwU2zM7tqF/uw/SqKD+ClHDmsCuLDd3BTWJZApfhBOiApWvQz+R1A4Us3lBFSl4TLxlhq4ATuAQ5+2Jo5eHzveX9F7fBr/vP59nFcAfAiwGHQYBAAA="
+            }
+          }
+        },
+        "10": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ARROW"
+          }
+        },
+        "11": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "12": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "CHORUS_FRUIT",
+            "amount": 64
+          }
+        },
+        "13": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        }
+      },
+      "ARMOR": {
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "DIAMOND_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 3,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "ReallyWorld 3": {
+    "name": "ReallyWorld 3",
+    "displayed": {
+      "item": {
+        "==": "org.bukkit.inventory.ItemStack",
+        "v": 2586,
+        "type": "DIAMOND_SWORD",
+        "meta": {
+          "==": "ItemMeta",
+          "meta-type": "UNSPECIFIC",
+          "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gray\",\"text\":\"ReallyWorld 3\"}],\"text\":\"\"}",
+          "lore": [
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"Click to send\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"a duel request\"}],\"text\":\"\"}",
+            "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"green\",\"text\":\"with this kit!\"}],\"text\":\"\"}"
+          ]
+        }
+      }
+    },
+    "usePermission": false,
+    "arenaSpecific": false,
+    "characteristics": [ ],
+    "items": {
+      "INVENTORY": {
+        "0": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SWORD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "FIRE_ASPECT": 2,
+                "LOOT_BONUS_MOBS": 3,
+                "DAMAGE_ALL": 5,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "BOW",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "ARROW_FIRE": 1,
+                "ARROW_INFINITE": 1,
+                "MENDING": 1,
+                "ARROW_DAMAGE": 5,
+                "ARROW_KNOCKBACK": 2,
+                "DURABILITY": 2
+              },
+              "repair-cost": 15
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_AXE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 5,
+                "DAMAGE_ALL": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_SHOVEL",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DIG_SPEED": 5,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_APPLE",
+            "amount": 24
+          }
+        },
+        "36": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 2,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        },
+        "5": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "GOLDEN_CARROT",
+            "amount": 64
+          }
+        },
+        "37": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "6": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "38": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "7": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ENDER_PEARL",
+            "amount": 16
+          }
+        },
+        "39": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "40": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "PLAYER_HEAD",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "SKULL",
+              "display-name": "{\"extra\":[{\"bold\":true,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"Тигринная голова\"}],\"text\":\"\"}",
+              "lore": [
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"red\",\"text\":\"Когда во второй руке и на голове:\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"+2.5 к урону\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"+25% к скорости\"}],\"text\":\"\"}",
+                "{\"extra\":[{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"gold\",\"text\":\"+1 здоровье\"}],\"text\":\"\"}"
+              ],
+              "enchants": {
+                "VANISHING_CURSE": 1
+              },
+              "attribute-modifiers": {
+                "GENERIC_ATTACK_DAMAGE": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 2.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "OFF_HAND",
+                    "uuid": "f24c04d5-cf5d-4be5-8305-825ff16b5a31",
+                    "operation": 0
+                  },
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 2.5,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]",
+                    "slot": "HEAD",
+                    "uuid": "2b4565d1-550e-478f-9161-f05b27657911",
+                    "operation": 0
+                  }
+                ],
+                "GENERIC_MOVEMENT_SPEED": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 0.25,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]",
+                    "slot": "OFF_HAND",
+                    "uuid": "803438b8-c61c-4ba5-a6a1-3dff30292bd2",
+                    "operation": 1
+                  },
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 0.25,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]",
+                    "slot": "HEAD",
+                    "uuid": "a8a16c05-4342-4dfc-83d9-d1cbcdd15a1e",
+                    "operation": 1
+                  }
+                ],
+                "GENERIC_MAX_HEALTH": [
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 2.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "OFF_HAND",
+                    "uuid": "deaeeb3c-a22e-4deb-ac44-a773e12f2ac4",
+                    "operation": 0
+                  },
+                  {
+                    "==": "org.bukkit.attribute.AttributeModifier",
+                    "amount": 2.0,
+                    "name": "ResourceKey[minecraft:attribute / minecraft:generic.max_health]",
+                    "slot": "HEAD",
+                    "uuid": "374aad7f-3847-40d1-80bf-425dedfd4435",
+                    "operation": 0
+                  }
+                ]
+              },
+              "ItemFlags": [
+                "HIDE_ATTRIBUTES"
+              ],
+              "internal": "H4sIAAAAAAAA/62Uu66jVhiFyWgizZykTJ8HcGHu4CJSuBnD8d4YDGygCjdzNxgMGJ4pZZoobxHlgeJzZhQlfYrd/Eta61v/L+0XDHvBvj9XY12f+vZS1Okn7CMMmxR7ObdxEdbF0LQv2MtT7NL+XqTDZ+zTPX3cxz4dXjAM++YT9vlcZNfwbfLh12o+3SojGbtwtHgeh/fhztWykPl8wR7SEBfMgHC7VlQyWuzTTZ8FbEwc2ZZCZDtNNXWRRPcW8qKpdOdgkim0djOR1/ri3hs2WpgUX8Y77l8JsWUZN7qsu4daygrLh9Tk7l+1Sn6Ntmmm+VlqJXfUbaSSzPdb53bcEno2EuuBDimRUZLUJziL6Vap5K6IubjGlmQpNLqFHos3SqZPCiMaRscx9XZWfF8o9WN4tjeOSXeIUVK84vSZWzxF1/ktgYDClHpPG1RwUqZpvgxeNSDx9sBPYQj1lnnd3920Vdl6l+Z8e3wAl7wFvZ2nQ7q7Aq3v9jGK18dhreidtZyaRo6I2HbJTKPjgamu0akz0cISxAkxhDn6nsX5WaDE9eHudzYvqKU+eOq59KKiv7Laar35mc0kPdz9UnibK3vKPdnmJns3o5YiE9e0s2XUnIhPo9HbrfY5EbcSlRzhRZklRIaUHIpIK0hDhKQEhroZFJrPH1LICZctXpqDrzkuuC76pstuLmLYA8j3eUxO5yW7HFdCYMXoemE4WHvpIuM8fqLCS5EzEftQZdWGPJDla0UZTlH0Ewo6K+vIkt5Fd7ZdYNTcBrbWCACDXWCmFgfY3qxmzkevSjju+qLjD3R6vsT9ugG4kW9e6ShOYmk2ThtuPE2PurwaB0LdW8DgCLEpGaVnZclp8jDDGb25sOTJ/OkT9q0b1mP6wUvnNtMkHQ8RUceUlUeeUGhymwE7XkAZM4YcU3AVSHCeXzVJKOKDPgVNPQROXWmFwGqSRoJGL2ApLEGp4HCtni8o/LKuQGPiAAUFlGMcygLhn7VBKoRMu4pLRAZdpLqG/8z94qPbEQk7Hz26mCQmrfiaR9bXqNnjiafXTuM+ElQvATLfGZODTgRfuRLVpZODuwQeeNe+9Hpm1fB4duj/zp49nn7D19w2OVizUfDTvzzGCNVjgODiowA/NkydSDs88PJ3juOql8D2F39VyMAWHlAGq1/Cyrd9Eq5WBUvzqcHaRxruNw4T2EEF130NSjEHK1ig7ZBQBXggC6tvZw9Q+jNslOJ9N5K4OwpvN3myV1B0FOd/ZtdWKIslUJ0ZkFYFSisH9r4AtpsbqrYCEiy+ndQGclbQ7J931Gb4ppcmDZA5+41CBarbBPKzIYI5JBXm2ekf9rcOF7PbYdh32ActeX6TH6M/ftn+sKjV73/+9eNv958DDPsbaJVYNHsFAAA=",
+              "skull-owner": "Socialismo"
+            }
+          }
+        },
+        "9": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "ARROW",
+            "amount": 64
+          }
+        },
+        "10": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TIPPED_ARROW",
+            "amount": 32,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_harming"
+            }
+          }
+        },
+        "27": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "28": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "29": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "30": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "TOTEM_OF_UNDYING"
+          }
+        },
+        "31": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "POTION",
+            "amount": 2,
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "POTION",
+              "potion-type": "minecraft:strong_turtle_master"
+            }
+          }
+        }
+      },
+      "ARMOR": {
+        "1": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_HELMET",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "WATER_WORKER": 1,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "OXYGEN": 3,
+                "DURABILITY": 3
+              },
+              "repair-cost": 1
+            }
+          }
+        },
+        "2": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_CHESTPLATE",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "3": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_LEGGINGS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              }
+            }
+          }
+        },
+        "4": {
+          "item": {
+            "==": "org.bukkit.inventory.ItemStack",
+            "v": 2586,
+            "type": "NETHERITE_BOOTS",
+            "meta": {
+              "==": "ItemMeta",
+              "meta-type": "UNSPECIFIC",
+              "enchants": {
+                "DEPTH_STRIDER": 3,
+                "PROTECTION_FALL": 2,
+                "PROTECTION_ENVIRONMENTAL": 4,
+                "DURABILITY": 3
+              },
+              "repair-cost": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "YT_STASO4egtr",
+      "uniqueId": "442da567-3514-3669-a666-0a10fa2491c8"
+    },
+    "time": 1753371746003,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/zHHSUSThRz"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Fudzuna",
+      "uniqueId": "5fffad09-5ede-3c6a-8d32-90c6c6440934"
+    },
+    "time": 1751552564078,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/z0Cm35zTQx"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "CONSOLE"
+    },
+    "time": 1751552548803,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/NSYlq1WVlg"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Fudzuna",
+      "uniqueId": "5fffad09-5ede-3c6a-8d32-90c6c6440934"
+    },
+    "time": 1751469696285,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/pu7aDmJDeX"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Fudzuna",
+      "uniqueId": "5fffad09-5ede-3c6a-8d32-90c6c6440934"
+    },
+    "time": 1751469634325,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/DHXpxYUZHx"
+    }
+  }
+]

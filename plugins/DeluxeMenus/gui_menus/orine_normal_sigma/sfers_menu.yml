@@ -1,0 +1,245 @@
+menu_title: '               §x§F§F§6§C§5§0§lС§x§F§F§6§6§4§5§lф§x§F§F§5§F§3§A§lе§x§F§F§5§9§2§E§lр§x§F§F§5§2§2§3§lы'
+open_command: shop_sfers
+register_command: true
+size: 53
+items:
+  '033333333':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 0
+    material: red_stained_glass_pane 
+    hide_attributes: true
+  '11111111111':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 1
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '2':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 2
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '34324':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 3
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '443':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 4
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '548586487476':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 5
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '698988675':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 6
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '79899898':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 7
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '83223254':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 8
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '94343434343':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 9
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '14343437':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 17
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4318':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 18
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '277777777777777777777':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 27
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '11221222222222222222222':
+    display_name: '&b&lГолова Цири'
+    slot: 21
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJhMGQyNTlhZWYxY2YzNmNkOGM2MTFjMzgwMDUxNTViOTYxMDEyN2JkZDIyMDVhNmI1YzYwNmRlMDQ4YjBkYiJ9fX0=
+    lore:
+    - '&cПроклятие утраты'
+    - ''
+    - '&7Когда во второстепенной руке:'
+    - '&9+0.4 Скорость атаки'
+    - '&9+25% Скорость'
+    - '&c-6 Максимальное здоровье'
+    - '&9+2 Урон'
+    - ''
+    - '&fЦена: &c&l150 &rꐃ'
+    - ''
+    - '§x§F§F§6§C§5§0§lН§x§F§F§6§B§4§F§lа§x§F§F§6§A§4§D§lж§x§F§F§6§A§4§C§lм§x§F§F§6§9§4§A§lи§x§F§F§6§8§4§9§lт§x§F§F§6§7§4§8§lе§x§F§F§6§6§4§6§l,§x§F§F§6§6§4§5§lч§x§F§F§6§5§4§3§lт§x§F§F§6§4§4§2§lо§x§F§F§6§3§4§1§lб§x§F§F§6§2§3§F§lы §x§F§F§6§1§3§C§lк§x§F§F§6§0§3§B§lу§x§F§F§5§F§3§A§lп§x§F§F§5§E§3§8§lи§x§F§F§5§D§3§7§lт§x§F§F§5§D§3§5§lь §x§F§F§5§B§3§2§lд§x§F§F§5§A§3§1§lа§x§F§F§5§9§3§0§lн§x§F§F§5§9§2§E§lн§x§F§F§5§8§2§D§lы§x§F§F§5§7§2§B§lй §x§F§F§5§5§2§9§lт§x§F§F§5§4§2§7§lо§x§F§F§5§4§2§6§lв§x§F§F§5§3§2§4§lа§x§F§F§5§2§2§3§lр'
+    hide_enchantments: true
+    hide_attributes: true
+    hide_unbreakable: true
+    hide_effects: true
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 150
+          deny_commands:
+          - '[message] §x§F§F§6§C§5§0§lВ§x§F§F§6§7§4§7§lи§x§F§F§6§2§3§E§lн§x§F§F§5§C§3§5§lи§x§F§F§5§7§2§C§lк§x§F§F§5§2§2§3§lи &8| &fУ Вас не хватает &cВиников!'
+          - '[message] &fИх можно купить на сайте §x§F§F§6§C§5§0§lW§x§F§F§6§9§4§C§li§x§F§F§6§7§4§7§ln§x§F§F§6§4§4§3§lW§x§F§F§6§2§3§E§lo§x§F§F§5§F§3§A§lr§x§F§F§5§C§3§5§ll§x§F§F§5§A§3§1§ld§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lp§x§F§F§5§2§2§3§lw'
+          - '[sound] ENTITY_VILLAGER_NO'
+    left_click_commands:
+    - '[console] p take %player_name% 150' 
+    - '[console] xkit orsigma %player_name% '
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+  '1543':
+    display_name: '&c&lГолова Дракулы'
+    slot: 23
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRkNDEyZDhhNmI5NmNkN2FhYTgzMjJlZjc1ZmY1ZjQ0Yzc4ODhjZjMyMjQwYWQ4YzkyM2E1OGNlYTc0MDdhNiJ9fX0=
+    lore:
+    - '&cПроклятие утраты'
+    - ''
+    - '&7Вампиризм'
+    - ''
+    - '&7Когда во второстепенной руке:'
+    - '&9+8 Максимальное здоровье'
+    - '&9+4 Броня'
+    - '&9+1.5 Урон'
+    - ''
+    - '&fЦена: &c&l200 &rꐃ'
+    - ''
+    - '§x§F§F§6§C§5§0§lН§x§F§F§6§B§4§F§lа§x§F§F§6§A§4§D§lж§x§F§F§6§A§4§C§lм§x§F§F§6§9§4§A§lи§x§F§F§6§8§4§9§lт§x§F§F§6§7§4§8§lе§x§F§F§6§6§4§6§l,§x§F§F§6§6§4§5§lч§x§F§F§6§5§4§3§lт§x§F§F§6§4§4§2§lо§x§F§F§6§3§4§1§lб§x§F§F§6§2§3§F§lы §x§F§F§6§1§3§C§lк§x§F§F§6§0§3§B§lу§x§F§F§5§F§3§A§lп§x§F§F§5§E§3§8§lи§x§F§F§5§D§3§7§lт§x§F§F§5§D§3§5§lь §x§F§F§5§B§3§2§lд§x§F§F§5§A§3§1§lа§x§F§F§5§9§3§0§lн§x§F§F§5§9§2§E§lн§x§F§F§5§8§2§D§lы§x§F§F§5§7§2§B§lй §x§F§F§5§5§2§9§lт§x§F§F§5§4§2§7§lо§x§F§F§5§4§2§6§lв§x§F§F§5§3§2§4§lа§x§F§F§5§2§2§3§lр'
+    hide_enchantments: true
+    hide_attributes: true
+    hide_unbreakable: true
+    hide_effects: true
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 200
+          deny_commands:
+          - '[message] §x§F§F§6§C§5§0§lВ§x§F§F§6§7§4§7§lи§x§F§F§6§2§3§E§lн§x§F§F§5§C§3§5§lи§x§F§F§5§7§2§C§lк§x§F§F§5§2§2§3§lи &8| &fУ Вас не хватает &cВиников!'
+          - '[message] &fИх можно купить на сайте §x§F§F§6§C§5§0§lW§x§F§F§6§9§4§C§li§x§F§F§6§7§4§7§ln§x§F§F§6§4§4§3§lW§x§F§F§6§2§3§E§lo§x§F§F§5§F§3§A§lr§x§F§F§5§C§3§5§ll§x§F§F§5§A§3§1§ld§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lp§x§F§F§5§2§2§3§lw'
+          - '[sound] ENTITY_VILLAGER_NO'
+    left_click_commands:
+    - '[console] p take %player_name% 200' 
+    - '[console] xkit draculashar %player_name% '
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+  '31543':
+    display_name: '&2&lГолова Кобры'
+    slot: 22
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19
+    lore:
+    - '&cПроклятье утраты'
+    - '&7Когда во второй руке:'
+    - ' &2+3.5 к Урону'
+    - ' &2+20% к Скорости'
+    - ' &2+2.5 к Стойкости'
+    - ' &2Отравляет врагов ядом'
+    - ''
+    - ''
+    - '&fЦена: &c&l250 &rꐃ'
+    - ''
+    - '§x§F§F§6§C§5§0§lН§x§F§F§6§B§4§F§lа§x§F§F§6§A§4§D§lж§x§F§F§6§A§4§C§lм§x§F§F§6§9§4§A§lи§x§F§F§6§8§4§9§lт§x§F§F§6§7§4§8§lе§x§F§F§6§6§4§6§l,§x§F§F§6§6§4§5§lч§x§F§F§6§5§4§3§lт§x§F§F§6§4§4§2§lо§x§F§F§6§3§4§1§lб§x§F§F§6§2§3§F§lы §x§F§F§6§1§3§C§lк§x§F§F§6§0§3§B§lу§x§F§F§5§F§3§A§lп§x§F§F§5§E§3§8§lи§x§F§F§5§D§3§7§lт§x§F§F§5§D§3§5§lь §x§F§F§5§B§3§2§lд§x§F§F§5§A§3§1§lа§x§F§F§5§9§3§0§lн§x§F§F§5§9§2§E§lн§x§F§F§5§8§2§D§lы§x§F§F§5§7§2§B§lй §x§F§F§5§5§2§9§lт§x§F§F§5§4§2§7§lо§x§F§F§5§4§2§6§lв§x§F§F§5§3§2§4§lа§x§F§F§5§2§2§3§lр'
+    hide_enchantments: true
+    hide_attributes: true
+    hide_unbreakable: true
+    hide_effects: true
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 250
+          deny_commands:
+          - '[message] §x§F§F§6§C§5§0§lВ§x§F§F§6§7§4§7§lи§x§F§F§6§2§3§E§lн§x§F§F§5§C§3§5§lи§x§F§F§5§7§2§C§lк§x§F§F§5§2§2§3§lи &8| &fУ Вас не хватает &cВиников!'
+          - '[message] &fИх можно купить на сайте §x§F§F§6§C§5§0§lW§x§F§F§6§9§4§C§li§x§F§F§6§7§4§7§ln§x§F§F§6§4§4§3§lW§x§F§F§6§2§3§E§lo§x§F§F§5§F§3§A§lr§x§F§F§5§C§3§5§ll§x§F§F§5§A§3§1§ld§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lp§x§F§F§5§2§2§3§lw'
+          - '[sound] ENTITY_VILLAGER_NO'
+    left_click_commands:
+    - '[console] p take %player_name% 250' 
+    - '[console] xkit cobrashar %player_name% '
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+  '3232323zx4':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 26
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '3aaaaaaaaaaaaaaaaaaaaa5':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 35
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '3dddddddddddddddddddddd6':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 36
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4fff4333333333333333d':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 44
+    material: red_stained_glass_pane
+    hide_attributes: true
+  'asassa4sasa5323':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 45
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4xcxcxcx6':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 46
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4rea34wrfae7':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 47
+    material: red_stained_glass_pane
+    hide_attributes: true
+  'aresrrfc48':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 48
+    material: red_stained_glass_pane 
+    hide_attributes: true
+  '50aaare':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 50
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '5fdzsfzfdsf3awr51':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 51
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '5sffeer32':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 52
+    material: red_stained_glass_pane
+    hide_attributes: true
+  'zxxxzsd53':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    slot: 53
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '32sdxccccccc32q49':
+    display_name: '&c⏵ &fНажмите, чтобы вернуться,&r'
+    lore: 
+    - '&f      в прошлый раздел'
+    slot: 49
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJkZDExZGEwNDI1MmY3NmI2OTM0YmMyNjYxMmY1NGYyNjRmMzBlZWQ3NGRmODk5NDEyMDllMTkxYmViYzBhMiJ9fX0=
+    left_click_commands:
+    - '[openguimenu] shopmain_menu'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    right_click_commands:
+    - '[openguimenu] shopmain_menu'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'

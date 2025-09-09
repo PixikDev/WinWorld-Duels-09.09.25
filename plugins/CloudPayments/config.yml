@@ -1,0 +1,7 @@
+# 
+#                         CloudPayments                          #
+debug: false
+shopId: '55'
+shopKey: b40c62d64f037d6ae321b429
+serverId: '69'
+requestDelay: 5

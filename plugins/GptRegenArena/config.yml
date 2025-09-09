@@ -1,0 +1,64 @@
+# Конфигурация плагина GptRegenArena
+
+# Настройки плагина
+settings:
+  # Единицы времени для restore_interval: hours (часы) или minutes (минуты)
+  restore_time: hours
+  # Интервал восстановления территории (значение в выбранных единицах)
+  restore_interval: 1
+  
+  # Название мира, который будет восстанавливаться
+  target_world: "ffa"
+  
+  # Название мира для телепортации игроков (спавн)
+  spawn_world: "spawn"
+
+# Настройки BossBar
+bossbar:
+  enabled: false
+  # Заголовок BossBar
+  # Доступные плейсхолдеры:
+  # %time% - время до восстановления (например: 3ч 2м 59с)
+  # 
+  # Поддерживаемые цвета:
+  # &a - зеленый, &c - красный, &e - желтый, &b - голубой, &f - белый
+  # &#FF0000 - HEX цвета (красный), &#00FF00 - HEX цвета (зеленый)
+  title: "&fДо восстановления территории &#FF7200%time%"
+  
+  # Цвет BossBar (BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW)
+  color: "WHITE"
+
+# Сообщения плагина
+messages:
+  # Сообщения об ошибках
+  no_permission: "&#FF0000У вас нет прав для использования этой команды!"
+  world_not_found: "&#FF0000Мир не найден!"
+  world_no_access: "&#FF0000Нет прав доступа к миру!"
+  backup_exists: "&#FFFF00Резервная копия уже существует! Повторное сохранение не требуется."
+  save_error: "&#FF0000Ошибка при сохранении мира!"
+  restoration_error: "&#FF0000Ошибка при восстановлении территории!"
+  no_backup_found: "&#FF0000Сохранение мира не найдено! Сначала используйте /regenarena save"
+  
+  # Сообщения об успешных операциях
+  world_saved: "&#00FF00Мир успешно сохранен в &#FFFFFF%timestamp%"
+  restoration_started: "&#FFA500Начинается восстановление территории..."
+  restoration_complete: "&#00FF00Восстановление территории завершено!"
+  restore_started: "&#00FF00Восстановление территории запущено!"
+  config_reloaded: "&#00FF00Конфигурация перезагружена!"
+  
+  # Сообщения для игроков
+  teleported_to_spawn: ""
+  restoring_territory: "&#FF0000Территория восстанавливается..."
+  countdown: "&#FF7200▶ &fВосстановление арены через &c%countdown% секунд"
+  
+  # Сообщения команд
+  usage: "&#FFFFFFИспользование: /regenarena <save|restore|reload|test>"
+
+# Команды, которые будут выполняться после восстановления арены
+after_restore:
+  enabled: true
+  commands:
+    - 'citizens reload'
+    - 'citizens reload'
+    - 'dh reload'
+    # - 'spawn %player%' 

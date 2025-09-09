@@ -1,0 +1,45 @@
+# Configuration file for Tuinity.
+use-new-light-engine: true
+lag-compensate-block-breaking: true
+delay-chunkunloads-by: 5
+send-full-pos-for-hard-colliding-entities: true
+config-version-please-do-not-modify-me: 2
+packet-limiter:
+  kick-message: '&cSent too many packets'
+  limits:
+    all:
+      interval: 7.0
+      max-packet-rate: 500.0
+    PacketPlayInAutoRecipe:
+      interval: 4.0
+      max-packet-rate: 5.0
+      action: DROP
+player-chunks:
+  max-concurrent-sends: 5.0
+  max-concurrent-loads: -6.0
+  min-load-radius: 2
+  autoconfig-send-distance: true
+  enable-mc162253-workaround: true
+  target-chunk-send-rate: -35.0
+  enable-frustum-priority: false
+world-settings:
+  default:
+    worldgen:
+      seeds:
+        populator: default
+  world: {}
+  world_nether: {}
+  world_the_end: {}
+  world_turnirs: {}
+  world_siege: {}
+  world_duels: {}
+  world_spawn: {}
+  world_boss: {}
+  ffa: {}
+  spawn: {}
+  spawn_the_end: {}
+  spawn_nether: {}
+  arena1: {}
+  duels1: {}
+  duels2: {}
+  duels3: {}

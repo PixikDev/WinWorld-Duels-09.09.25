@@ -1,0 +1,16 @@
+prefix: "&cКоды&7 » "
+messages:
+  success: "&aУспешное использование кода!"
+  limit: "&cЛимит использований исчерпан"
+  not-found: "&cКод не найден!"
+  empty: "&cВведите код! &f/code код"
+  incorrect-usage: "&cНеверное использование команды! /code [код]"
+  reload-cfg: "&aУспешная перезагрузка конфига"
+  reload-data: "&aУспешная перезагрузка базы данных"
+  reload-no-args: "&cИспользование команды /codereload <config>|<data>"
+  reload-no-perm: "&cУ вас нет прав!"
+
+use:
+  title: "&cWinWorld"
+  subtitle: "&aКод успешно активирован!"
+  sound: "ENTITY_PLAYER_LEVELUP"

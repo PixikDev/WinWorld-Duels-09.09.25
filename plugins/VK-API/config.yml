@@ -1,0 +1,12 @@
+groupInfo:
+  groupID: 230353561 #Сюда ваш ID группы (Опционально, можете не указывать)
+  groupToken: 'vk1.a.zm4OWQfYe7Z_fpUcEYz_94ZYGCoQOrNcJ4CVC1RELXzrwMMdVUymAbpFrxs3EsL3CGerM5jTpEhSHjYXSvYRVJJzpUvXpa2EV8QCy-qKqTQadD4YSa5knzHIoxPN5uIJ8L3o_nAHmZnf9elwHuC3AsVLB41C-6DHMxFNhJJbVxrc4a8l1i2hQYuLlhbXA-cHtI81GIbrkf9N_jWJxAaNhQ'
+settings:
+  delay: 15 #ВНИМАНИЕ! Не ставьте слишком низкие числа ( не ниже 10)
+  logging: false # Логирование, нужно при анализе запросов
+# Поддержка прокси серверов, необходим если сайт vk.com не работает
+proxy:
+  # NONE, HTTP, HTTPS, FTP, SOCKS
+  type: NONE
+  host: 'test.com'
+  port: 1234

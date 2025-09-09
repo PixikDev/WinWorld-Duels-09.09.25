@@ -1,0 +1,542 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 43
+npc:
+  '2':
+    metadata:
+      cached-skin-uuid: 72e6d1ab-7bdd-4072-be78-ba443d6507dc
+      cached-skin-uuid-name: normal
+    name: '&#FF6C50&lС&#FF6645&lп&#FF5F3A&lа&#FF592E&lв&#FF5223&lн'
+    uuid: 02e44698-f73d-4e2a-a063-d44d620411aa
+    traits:
+      location:
+        bodyYaw: -173.70757
+        world: ffa
+        x: '6.5156'
+        y: '43.0'
+        z: '5.5251'
+        yaw: '-173.7076'
+        pitch: '6.6936'
+      skintrait:
+        fetchDefaultSkin: true
+        signature: CaCDcqgMR7DAx8q9fd4lqMnSC836rtX0tDOogh1LP3LpSezx9VxHcAQVw+JHFYCJbQkTj/quyVSy8tVRUrygqi/UnxdAXdKZ2xCY1gI0/dL/ny9eRC5dg83CMm5unmnwxqagP1NBAirSbvIaq2hVMgBo3EluFg9DGX5rtCgRjm7F8G5SPkZLHKNiPAbqa7qott86DHQSq067g/IwXJdLNfKqFom3ZOE3NQXQ9uQR+gUi9Grh5L9yW/CRBgHkLaxA97HQHFc4O0Mr2bIcbGJnyTgUcLXlNAYLho0UUb0XKNttwhZRZuzw98kGn6D13BEviILw2ZJZ15UpYKF50gLClZaumWSc0NTSdSEAxF5R+lQ9/vFzQsjhD2ftxztC4A48WE9kC7g/nU5qSYwsjVTAAmwMnTjacp46B1xW7tqvweSkrao7s9zqX5K1O4ZBhDAcXvrihSTrZ9ssUnDgDIlEjWzDjgYIhojbwFMx5TRpqT1PbSGaeQwoThIDWsJXzu76ScjC6pDiaw4rDJCuN1CYcub64B6T2AV6y/mt/nVCagd+F4jNW3GkcPSYcG3O9+n5txM2G3dXaNkEcWEf7X0xKI7/gGgfVU7gnCXjh+YpdwaxbC8Zvza1Baf9ARVfhowppMlUqmZairyNWE+ruG1LufMeBxj2tyB2sgnPlyDPHcg=
+        skinName: normal
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjA5NjI5OTkzOCwKICAicHJvZmlsZUlkIiA6ICI3MmU2ZDFhYjdiZGQ0MDcyYmU3OGJhNDQzZDY1MDdkYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJub3JtYWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE1YWEzZmIxNzcxZmUxNDE4YjRmNTg0MDhiNGJlMDdjOWQwMDI2Y2E2MThkNTJjNWUyZWQ5NWNlNmVkNjc0MCIKICAgIH0KICB9Cn0=
+        updateSkins: false
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+      spawned: true
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: spawn
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,scoreboardtrait,owner,type,rotationtrait,hologramtrait,skintrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '1':
+    metadata:
+      cached-skin-uuid: a45fc1c3-eefa-4663-94ca-0ecf66d188cc
+      cached-skin-uuid-name: stas
+    name: '&#FF6C50&lТ&#FF6A4D&lе&#FF694A&lл&#FF6748&lе&#FF6645&lп&#FF6442&lо&#FF623F&lр&#FF613C&lт
+      &#FF5D37&lн&#FF5C34&lа &#FF592E&lа&#FF572B&lр&#FF5529&lе&#FF5426&lн&#FF5223у'
+    uuid: 19b76d27-28ae-496f-aea0-9091fca68235
+    traits:
+      location:
+        bodyYaw: 129.02167
+        world: spawn
+        x: '13.3645'
+        y: '102.0'
+        z: '-4.5018'
+        yaw: '109.0217'
+        pitch: '-2.901'
+      skintrait:
+        fetchDefaultSkin: true
+        signature: w50p8X0FOMNefj44HvtghyvV/uDRP9AJQXOvIGNZknyHvMIQyrLBjXFb8kK6ftq/ik3Cr8eQYZm4f7tMQ98YCwvgT26uQFSvlPbN08kFMQ7+iWWKwujOpt6y1VTMBgMhDkUVRmHl7oisVlmEEtM/YATjblNYJ8gNawTOkg0ffhIrwo9SPK7cUD4OUiNSFlKSMunLQPaazpFKahzS0R5mN6JbdCEXIp8e4HPKIhH0J3/w4u2piOT7Jyq9IidiNbqKNqmvAeBaEgHIsbNBlbIQzSgvOaskXNxUjSLCuKBh0Y6dY5gpYCWSN0TIQWXU32LlYdXTuksFjYoPgktClgH/zS5ETF2sVgUSQqKoGskqqFhsmFwMb2Dl4bxFY4oxR6Qd7UdxH4P8yag/NskZ2hv/Fs1/yCoQPqBI6dLT6Lj5fYsT4v9K9Tk+XQkhgDKWKHqgQRgOwc4s9Ric06Bdpot58+azE1x8Uo5ZS7kFzIlO7PkvY3c+Wgf+6Ot4/yzAmmiHhSwb8V2P4AMX/5Ph8EXa3vWtorgWaP6iwQYCaOOLOkIWkAuzVbGjsvRu57fcyshfjveWGvpA8lGCoj15J+7mkMBmYMT4yHw6Fu5J8gBUfZ5VdRcMhpPsd+Io9sYgTX3YgXYxD1vDvQrM4nk9gvWPO9hkNJBX4tOuiSp/QJD3Szk=
+        skinName: stas
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjA5NjA3OTA5NywKICAicHJvZmlsZUlkIiA6ICJhNDVmYzFjM2VlZmE0NjYzOTRjYTBlY2Y2NmQxODhjYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdGFzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2JmMjYxYzg5YWUwYzhkMTI0ZDAyZDA2ODczZjk3NGZiNGRhZTU0YTg4ZTFiYjI3ODZiYTIzYjBmY2FhOGUwNTgiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9
+        updateSkins: false
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+      spawned: true
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: warp arena
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,owner,scoreboardtrait,type,skintrait,hologramtrait,rotationtrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '0':
+    metadata:
+      cached-skin-uuid: 0f3e7a3f-030e-4e27-914c-d5b0595414de
+      cached-skin-uuid-name: spookycat
+    name: '&#FF6C50&lБ&#FF6A4D&lе&#FF694A&lс&#FF6747&lп&#FF6544&lл&#FF6341&lа&#FF623E&lт&#FF603B&lн&#FF5E38&lы&#FF5C35&lй
+      &#FF592F&lн&#FF572C&lа&#FF5529&lб&#FF5426&lо&#FF5223&lр'
+    uuid: f18cd9fb-07f4-43b2-b023-3b2cb13d510b
+    traits:
+      location:
+        bodyYaw: 155.23672
+        world: spawn
+        x: '13.5578'
+        y: '102.0'
+        z: '5.4868'
+        yaw: '175.2367'
+        pitch: '21.0406'
+      skintrait:
+        fetchDefaultSkin: true
+        signature: MVKTTsAnGXxIMGkJkzlEDVKBHN/ZsbZYqQX5ICcy22Zgl1EYzFglIM9B/qqrKQi9P1UDl98imSkMkJ+x9wDjmjX7fhq+kZG5Ej8/zbhHtRg9WgVUzTafTXxptGzsutnq/DdkidN+DUhsAnHuTkfNe0atPEUob7WxTi8nbwzMLyvnCYSc9HFV0S2rK3rngtD7rljpH1FnVQyBhLgILVxtq319Z4LJdWd8KHwyYzTsjWGi/yUfo80+88XmquW649aMtnr2XcB5iqFMUl09svR+eAMP3o7iX9/Jciib+ADeAQZW/M9rmgAwIBAYJAwgIui7OSplJUHxDJachs6oRgFLR/RFjOB4Pah9fanSPm8p3WILTccLddwwIYgNJ/UJE73csdpz7vEBbB/6+ON+Q5jLvuKKdvC2+5bt/iJDbVZP9kzulGX6RamtImV3b+T5mB+RPhLCjgyLf7qCcXWDgiqTUGpQBFmSg/vu7YIlxTwsBrWWNiXveBvdaJxYJyFFtRK2+sWpPH15nSWBC06JOwtoxLTWeKNY9NMN5VgT4yTNQP0SSNHlY7nERquvW13MSCOW2z/SRJsRMy/Q6sJDawkbxQcaJDdPngeMau9qT1rF/ZOYpGo6+JNssg3WEshOTuMVISQETyMthlkJkErEbUHabWQFKX2l2/IHm4zHdTI46js=
+        skinName: spookycat
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjI3NDk0MTAzOCwKICAicHJvZmlsZUlkIiA6ICIwZjNlN2EzZjAzMGU0ZTI3OTE0Y2Q1YjA1OTU0MTRkZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcG9va3ljYXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDg5N2ZhYmRiNzI2MGRiNzQzOWVmOWE4MTA4NjkxOTc5NzI2MmMxMTYzNDNkM2MxNWZhYWUwZmYzZTcwMWQ0YyIKICAgIH0KICB9Cn0=
+        updateSkins: false
+      spawned: true
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: kit free
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,owner,scoreboardtrait,type,skintrait,hologramtrait,rotationtrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '6':
+    metadata:
+      cached-skin-uuid: 069a79f4-44e9-4726-a5be-fca90e38aaf5
+      cached-skin-uuid-name: notch
+    name: '&#FF6C50&lМ&#FF6A4C&lе&#FF6748&lн&#FF6544&lю &#FF603C&lс&#FF5E37&lе&#FF5B33&lр&#FF592F&lв&#FF572B&lе&#FF5427&lр&#FF5223&lа'
+    uuid: 8f988578-af71-4d9d-ab5f-bfc93c0101b6
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        signature: m3VvWYZQRWJwxTdPf5u7x6gIzhmWtjwSFq+I7OEiZeDCUn+NQO2WkyZMBeKaWGVz1afjA57pD23Ml+bjDKzUfPZfd36CWm+YOZpmtEibVF1o9ESWysLPwoIONDRpGWO0X6UzlUwHUI16M+4JTIlCnYDqzfMu9RQLN0BHbBSZrsTzJyv/KeW/+Uapsbs9HcjQCcSdaNRTeW4ZFAPFWVS8tjHEgFsoYHwIhIDQhyCd0ss8Q4ikmfxe80YfvkbxzwBju6sWUEwDtacNYkEtROxn8ixlLo+wQrjEBdSrTVTk28QCtgIIEy6fB0rrPLoIT6NPttofydBfJNx3GEttDMU+7BXOXeHj0HDyFHOP0lMNoTfMRHSawBJXpXOiRSCs67C376yjIhn8YNBuGhFR1OhpYrC+b4vBd4MmxLb2Yps3+iaH2tT5n3KJdsdWRDQ8hbzCK1HtMLMPNBL1iwMfeIA9O5p9hOMFR828NJ6xDCOuTcdLHK+Ma2K6QhCXur9vmzrDxdRqLNomAUlHlEGdEbbU/RXfj/5Pd/qd1wJRUA7R3c5kY1AwTBpl0w4Sjpv/ZSQAY1EzOlxNibCVi22mVkJK8v3N2Rmx0mGehcdy7POyPwXTBDnCkLYL8XeDIuoCkI60SponnnXLUEjR+3MWYeTX5JXnUrhqkLCC4Xsl5IDHQoo=
+        skinName: notch
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjExOTkyMjMzMSwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==
+        updateSkins: false
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: menu
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+      location:
+        bodyYaw: 81.04961
+        world: spawn
+        x: '34.52'
+        y: '101.0'
+        z: '-8.5059'
+        yaw: '81.0496'
+        pitch: '11.9668'
+      spawned: true
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,scoreboardtrait,owner,type,hologramtrait,rotationtrait,skintrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '5':
+    metadata:
+      cached-skin-uuid: 0dddbce9-cba7-437f-8b98-4daeb5f9cb59
+      cached-skin-uuid-name: staso
+    name: '&#FF6C50&lК&#FF6A4C&lо&#FF6748&lд&#FF6544&lы &#FF603C&lс&#FF5E37&lе&#FF5B33&lр&#FF592F&lв&#FF572B&lе&#FF5427&lр&#FF5223&lа'
+    uuid: 20a80183-68e0-4797-bee2-181ac9fbe3b0
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        signature: fhEElpDKmfqeP48pc2CAQ4tqPIJ3uOqZieJ5/yft+KEDwLeB6suJhJXd43Fb42aRMRrCviIbgXjfrbydkQEbkXS02rSekwydc8uDI5Q7yCuHBLlaFWsJxc5H08eSFmGZBC2v4rtZpbyQnWhyXZIJgpw9Dfne/FviksuJrHPbik22WmL5LrpbGv3yw+wppxNTo5w/fj3seu06EwAHg9KRApO7bZpsDRFuauFppd2TKDDQvWKjSes0kaADYR4VIx5m38U6wdc/mtgEctygaaY8w0Mh1akrHWPwKAhqClyud/A04ABNdWjO89CFuKBV0tGojl1tfvbq8d+tmqPC30U+YLT8N9V9XeiaDjTr3ts/bXpV0r/y9VTuzLGg7Vm0FvJRHRsBjplbcF+BE7i9Ko/GYcsDtILQWUW8DDH0LZqlpbDWAgg2ZxJlpB9n35jmdWi6tLr0QqezquIbBnSzB7mYn44tiZSXP5Gf5cvplZB9Wir/dq59q7k1AyWFXBYhQYD/QA35ac+Y/5OnQLl51qQcSvVwHjdn+3ykR3ZpL5VniQHb4D/VtKvNvwvHuSgB5ve3hIsW84xji5gL3ZU5QOLn4ccFCPypCxTGjD12PHljRNi3GCZHy+fqvDebD66DQue9oMVE8XziNZRrRzj/g3x/nGOHTIEoj9Ok6PR0kmUvFO4=
+        skinName: staso
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0OTU3MjAzNzU2NCwKICAicHJvZmlsZUlkIiA6ICIwZGRkYmNlOWNiYTc0MzdmOGI5ODRkYWViNWY5Y2I1OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdGFzbyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81NDc1YzhmMTVhNTFjMTYzYTExNzY5YTExN2QxZWNmNjQ4NGJmNWY0MTY5ZGE5ZDAzNWYyZmY3ZTlhMDNkMDQ4IgogICAgfQogIH0KfQ==
+        updateSkins: false
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: codes
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+      location:
+        bodyYaw: 102.46635
+        world: spawn
+        x: '34.4719'
+        y: '101.0'
+        z: '9.4656'
+        yaw: '122.4663'
+        pitch: '11.5699'
+      spawned: true
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,scoreboardtrait,owner,type,rotationtrait,skintrait,hologramtrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '4':
+    metadata:
+      cached-skin-uuid: bb96380e-1c08-4cdc-a7fb-e40a2280106d
+      cached-skin-uuid-name: orinewtf
+    name: '&#FF6C50&lТ&#FF6747&lи&#FF623E&lт&#FF5C35&lу&#FF572C&lл&#FF5223&lы'
+    uuid: a7e4a93f-2c18-4506-8f5b-b81a83f98796
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        signature: RibdI1D89zaj/xsNfNbvu8ALwMzy3D/C804kWxJbjEbY/amF2r6ncegpp13vLmzvVsGEDcJ8w2DA5jbmxK/osmokIQcAysdEb4hm4nZ+ZsAfMBLIkCorU4AFDVQJq3XemYxV/ek8PS6vKTRyt1ZUNMKqtGQIyswDB/YjVwc6X+r7GXNOUr5NOH2GvOl81GGl24ynd9cQ4eaeXBOTNDqJD8sdjlqdLMffpsEWRmphS4UaZOS9n7BRTT2v/MElFo2okS9011d+T6PSPhRHuu2vrTUQWSApFgJ2WRVzqE2T8OuJkmh0igKnwP6Rf7fCNQ5LgOTck1YF5g6OhySrh8iCyZlm5YU2b3UoP8QpwVOZ2uckehkwy6WmtM1F4QdOdcsndBkF3Ag6W2AmHCsGYZ3sV8pb2VMnu6OuAD/hkzx8ew/6I4IkmPAwTmqO2kM2j3KZtLhLPpZvZ3VEWXFOHxMC8LGNGcb81RWMa18T9algMConCWsG+9R+rw0emGXG30pzvvl8RWZxlB4L/EHcSqktOg1nmM9+1U7phJLbh9mpeFqChVr/Db7G3KKoniw+NMcxY0QP3CC0VMv2uAPJ/jWEtm2zeD3T5VGeiR1DFMA6I8J+WTshmZpPeaXvngmPvzLhWCXDUU6z6u9ysXBzxRTpxwwkotingE7WX7LlUokMVMc=
+        skinName: orinewtf
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjExOTc4Mjk2NCwKICAicHJvZmlsZUlkIiA6ICJiYjk2MzgwZTFjMDg0Y2RjYTdmYmU0MGEyMjgwMTA2ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJPcmluZVdURiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYzA4NGVmM2RlY2ZmOWNmNTFlMGJjZmRlODVjMWQxODg0ZWExZGE0MjNjYmNjMDMwYWMyZGJhYWQ3OTE5YjVhIgogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZDlkODJhYjE3ZmQ5MjAyMmRiZDRhODZjZGU0YzM4MmE3NTQwZTExN2ZhZTdiOWEyODUzNjU4NTA1YTgwNjI1IgogICAgfQogIH0KfQ==
+        updateSkins: false
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: tituls
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+      location:
+        bodyYaw: 124.62648
+        world: spawn
+        x: '32.4769'
+        y: '101.0'
+        z: '13.5178'
+        yaw: '104.6265'
+        pitch: '3.7727'
+      spawned: true
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,scoreboardtrait,owner,type,skintrait,hologramtrait,rotationtrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '3':
+    metadata:
+      cached-skin-uuid: 41c6a4c4-16c0-420a-b0f6-09b79f690d9a
+      cached-skin-uuid-name: sigma
+    name: '&#FF6C50&lМ&#FF6849&lа&#FF6341&lг&#FF5F3A&lа&#FF5B32&lз&#FF562B&lи&#FF5223&lн'
+    uuid: 2e0af4ba-3a24-4921-9318-1313cb20ab56
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        signature: IB4nQWeRlOR+0k+iMUrrHiDK/ivzCoiCK0UOz8L6b286pW+2NZ0FMDW5s1LlrhrBRsMEK1C5SKvLnUlawPvn9RO0bbRHEZgjatkGsYNJTROOK4G1UHPKgmx5WT85nV5QN826DDECHzyYOvDfXwcwMN6NkM1VPirJn1iSsB84GUtNitXjBm8v+nRm9jVUsosHlEps5+uRtkiisOwW1c8ju5w67gVukkk2Bd5+QgVPAsm834gtatTJh+M1Wci9x+2yQSGbXwUIyNC9LREhB64ooaAJVzdTxjrgYYHpFqWsEnQkNudCk7BUwAQ2Zymt5xsLLo031SAz0VWNRwiXbSJ5IRK++VMtWKZExqKrzzcxmqNxaaroZ0nZrzS+IDzIw6hiLc7DPN3pv3+S//YDR5PAxYGFa9hQ9xLsAINoV0yx4UMB3ck6dOSgHZ0uei7v/6Ghu1lUqPmIv+VlRUx5cQ585T/u2AotTmiK0Raqlw06pumg/CXSsZMBkz1rWSZ1r0S9CuSp/h9JDJ5dQY9wjRgGyYaQg9ZX98W8rmHt92vzirYAEXkLMh4q5aAavmz1CmtjgQupweD1aGr8qeTQ8cV9EljhWE84TGmFLoqoAFa+dfXSV5yOYLWjgSUY4TwGcQRfP4pNO+NFYV1t0VnrJHr/F48i09zShKtb3N02oZWvG1o=
+        skinName: sigma
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjExOTcxNDkyMSwKICAicHJvZmlsZUlkIiA6ICI0MWM2YTRjNDE2YzA0MjBhYjBmNjA5Yjc5ZjY5MGQ5YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTaWdtYSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81MzNhOGYwYzAxOTA5ZDA1Mzc3ZDUwNTYzZmZiYjA5NmE1MTgyZjVmODEyOTJkNjkzMjM1YjA2MDg4M2IyM2NkIgogICAgfQogIH0KfQ==
+        updateSkins: false
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: shop
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+      location:
+        bodyYaw: 11.842026
+        world: spawn
+        x: '32.4671'
+        y: '101.0'
+        z: '-12.5421'
+        yaw: '11.842'
+        pitch: '13.1152'
+      spawned: true
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,scoreboardtrait,owner,type,rotationtrait,hologramtrait,skintrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false
+  '7':
+    metadata:
+      cached-skin-uuid: bb96380e-1c08-4cdc-a7fb-e40a2280106d
+      cached-skin-uuid-name: orinewtf
+    name: '&#FF6C50&lК&#FF684A&lи&#FF6543&lт &#FF5D36&lF&#FF5930&lR&#FF5629&lE&#FF5223&lE'
+    uuid: bc87fb4d-39dd-4c4f-9092-95837ac05f0d
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        signature: WQLl+SzVu6FP5zqpdo2fs6qmsOs/nap39u/CLlwL9MQfX8mtq2L2/mkYkw2mdJogsuZOOBg1lgPIn3OQjhMld6fbf3wVu+F+InE+27g02ZKRcBio6Yh/9usWuu1XmNGUXhqikwyGtMyQvrPHcevNZKLzGVBtE7eyw4/a/tRR/AtvvLWH7WlEjZQYs7uUPZm4o9X+tH1mxUVfr3guQrFibMgldivy/znzPT/W52AvnSFBXqXgwDxfLyImoIrIpke/9riSQ52b1+gp0xby9XDb4W9EAFPNQblrfpPLnAw35+RmrFKUjXAcxsmys8T1Sl35WHOL6mDPYDUvW0JZ7rlU/S/1OiJ0z11XgNPa1Jg5787NF3jtibXkPquc1khkXdxAmnKZrMiL+shFxIHYlI1FgZMYUufnDqb31HXdvBp/UiiNKP5I+UC7NhzkOYeg2J5Y9ETEYtZgCGNiKLEJ7zYUGQgABZNEzp0tRWiOS9Rm/+YOEP7V+BTtfeiBsJD+V1lyP6fAvF6vbqszJf1UPKg0rVuDi22NJZq3K7jqJjNnVrX5t1Bat5B7S+5HQfJ9Q/lwB7qCaYai4/lBgobWhJcrRAgme58CFVKfDdrPE6nfNFXAR21gnKKxDJdOY+hcW32boYoglJAglAPM1SjYiJ+1s/uPCVMxmhUtBY8m/2IGBP4=
+        skinName: orinewtf
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0Nzc2MTA5NzIwOCwKICAicHJvZmlsZUlkIiA6ICJiYjk2MzgwZTFjMDg0Y2RjYTdmYmU0MGEyMjgwMTA2ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJPcmluZVdURiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYzA4NGVmM2RlY2ZmOWNmNTFlMGJjZmRlODVjMWQxODg0ZWExZGE0MjNjYmNjMDMwYWMyZGJhYWQ3OTE5YjVhIgogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZDlkODJhYjE3ZmQ5MjAyMmRiZDRhODZjZGU0YzM4MmE3NTQwZTExN2ZhZTdiOWEyODUzNjU4NTA1YTgwNjI1IgogICAgfQogIH0KfQ==
+        updateSkins: false
+      owner:
+        uuid: 4d91a099-8ebd-3322-a183-6baa27120e28
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        headonly: false
+        linkedbody: false
+        perplayer: false
+        randomLookDelay: 60
+        randomSwitchTargets: false
+        realisticlooking: false
+        targetnpcs: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      commandtrait:
+        cost: -1.0
+        executionMode: LINEAR
+        experienceCost: -1
+        hideErrorMessages: false
+        persistSequence: false
+        commands:
+          '0':
+            command: kit free
+            hand: RIGHT
+            player: true
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+      location:
+        bodyYaw: 23.493729
+        world: ffa
+        x: '6.4653'
+        y: '43.0'
+        z: '-4.5246'
+        yaw: '23.4937'
+        pitch: '11.6229'
+      spawned: true
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: mounttrait,inventory,lookclose,location,commandtrait,spawned,scoreboardtrait,owner,type,hologramtrait,skintrait,rotationtrait
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: false

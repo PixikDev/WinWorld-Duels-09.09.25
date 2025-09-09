@@ -1,0 +1,92 @@
+Name: bushidozhostaso4egtr123
+Cooldown: 0
+Permission: nKits.kits.bushidozhostaso4egtr123
+Order: 0
+FirstTimeJoinKit: false
+OneTimeUse: false
+Inventory:
+  Main:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"§a§lШар Спонсора"}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: da6380e5-c2b7-4ddf-a369-5b0d1ba44bb1
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.25
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: b89dafe3-348f-4f78-bde6-6d85b70e92d6
+          operation: 1
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: caa109eb-8367-4baa-aac6-f8ce15e71cff
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 8340acb7-d041-4d05-91b7-6912e00eea90
+          operation: 0
+      internal: H4sIAAAAAAAA/02PTVLCMBiGPx1lsHoMD9AK1GHhjI5BSYektvQv2fETSGuCTGmlYfQ2HsGtd3HPJezS3fvM82xeC8CCq+lrrdRL+bbKlbDAatdWlFUudhfQrURT1aXYWQBw0oXzZKZqAd/CeDbPpL3MPLUw2G05mtrKx8X2Fm8SM3/ELtatHz+4EzP81w6qWTpQrOdJvgnquU7sSS9UYhw6Cx2/kyLJacoli6SiaN1wTXMfhQXTiSZp7LBDYMhzcMOidcMirmghNU1He3qI9wQ9SYJw30fYYSkxBI36PPUUNd5wldl3AJdwipftkbOPjkh+f+47X9fbz8o9HgH+AAh7khIKAQAA
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  Armor:
+  - null
+  - null
+  - null
+  - null

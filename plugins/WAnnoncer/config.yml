@@ -1,0 +1,138 @@
+groups:
+  - site
+  - discordnews
+  - privyazka
+  - moderation
+  - newstg
+  - promocode
+  - bagi
+
+delay: 300
+
+sound:
+  enabled: true
+  sound_name: ENTITY_EXPERIENCE_ORB_PICKUP
+  volume: 1.0
+  pitch: 1.0
+
+hover:
+  link_color: "#FB8408"
+
+messages:
+  site:
+    lines:
+      - " "
+      - " &c&lꐁ &fХотите &c&l&lподдержать сервер&f и получить доступ"
+      - " &c&lꐁ &fк экслюзивным возможностям?"
+      - " &c&lꐁ &fПокупайте донатные услуги на нашем &c&l&lсайте"
+      - " &c&lꐀ &c&lhttps://winworld.pw"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "https://winworld.pw"
+
+  discordnews:
+    lines:
+      - " "
+      - " &c&lꐁ &fХотите быть в курсе последних новостей"
+      - " &c&lꐁ &fи обновлений сервера &c&l&lWinWorld&f?"
+      - " &c&lꐁ &fПрисоединяйтесь к нашему каналу в &c&l&lDiscord"
+      - " &c&lꐀ &c&lhttps://discord.gg/winworld"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "https://discord.gg/winworld"
+
+  privyazka:
+    lines:
+      - " "
+      - " &c&lꐁ &c&l&lВнимание! &fУчастились случаи взломов аккаунтов!"
+      - " &c&lꐁ &c&l&lПредостерегаем: &fзащитите свой аккаунт!"
+      - " &c&lꐁ &fПодробности о безопасности читайте по команде"
+      - " &c&lꐀ &c&l/link"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "/link"
+
+  moderation:
+    lines:
+      - " "
+      - " &c&lꐁ &fХочешь наказывать нарушителей и помогать серверу?"
+      - " &c&lꐁ &fПрисоединяйся к нашей команде проекта и оставляй"
+      - " &c&lꐁ &fсвою заявку на форуме"
+      - " &c&lꐀ &c&lhttps://discord.gg/winworld"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "https://discord.gg/winworld"
+
+  newstg:
+    lines:
+      - " "
+      - " &c&lꐁ &fХотите быть в курсе последних новостей"
+      - " &c&lꐁ &fи обновлений сервера &c&l&lWinWorld&f?"
+      - " &c&lꐁ &fПрисоединяйтсь к нашей группе в &c&l&lTelegram"
+      - " &c&lꐀ &c&lhttps://t.me/winworld"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "https://t.me/winworld"
+
+  promocode:
+    lines:
+      - " "
+      - " &c&lꐁ &fСкидки на сайте по промокоду! &c&l&lWinWorld&f?"
+      - " &c&lꐁ &f12% - &c&l&lSTASO12"
+      - " &c&lꐀ &c&lhttps://winworld.pw"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "https://winworld.pw"
+
+  bagi:
+    lines:
+      - " "
+      - " &c&lꐁ &fНашли &c&l&lбаг? &fЕсть &c&l&lпроблемы &fс заходом на сервер"
+      - " &c&lꐁ &fили же имеется &c&l&lвопрос &fпо технической части?"
+      - " &c&lꐁ &fМожете написать техническому администратору"
+      - " &c&lꐀ &c&lhttps://discord.gg/winworld"
+    hover:
+      enabled: true
+      text:
+        - ""
+        - "&x&F&B&6&1&0&0 ꐁ"
+        - "&x&F&B&6&2&0&0 ꐁ &fКликни, для перехода по ссылке!  "
+        - "&x&F&B&6&9&0&0 ꐀ"
+        - ""
+    url: "https://discord.gg/winworld"

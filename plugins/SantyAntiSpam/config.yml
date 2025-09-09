@@ -1,0 +1,42 @@
+# by orinewtf
+blocked-msg:
+  - dsc.gg
+  - discord.gg
+  - https://dsc.gg
+  - https://discord.gg
+  - переезд
+  - .ru
+  - .ру
+  - .рф
+  - .pw
+  - .su
+  - .com
+  - .online
+  - mc.
+  - play.
+  - хуйня серв
+  - хуйня сервер
+  - слив сборки
+  - переходим
+  - сервер закрывается
+  - стас умный
+  - стасочегер умный
+  - станислав умный
+  - newcode
+  - nursultan
+  - ньюкоде
+  - невкоде
+  - нурсултан
+  - катлаван
+  - катлик
+  - нурик
+  - nurik
+  - new code
+  - newcod
+
+actions:
+  - mute %player% 7d &c&lУпоминание сторонних ресурсов -s
+
+msg-action-blocked:
+  - "&8(&cSC&8) &6ffa-1 {rank}&7CONSOLE &8» &cНайдено спам слово! &8(&7%player%&8/ &7%blocked_msg%&8)"
+  - "&8(&cSC&8) &6ffa-1 {rank}&7CONSOLE &8» &c%player%&7: &8%blocked_msg%"

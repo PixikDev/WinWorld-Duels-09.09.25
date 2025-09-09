@@ -1,0 +1,14 @@
+destiVisible: false
+perPortalCooldowns: {}
+portalVisible: false
+pos1:
+  posX: 17
+  posY: 99
+  posZ: -2
+  worldName: spawn
+pos2:
+  posX: 13
+  posY: 99
+  posZ: 2
+  worldName: spawn
+selectedPortal: null

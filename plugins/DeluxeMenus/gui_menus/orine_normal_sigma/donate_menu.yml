@@ -1,0 +1,298 @@
+menu_title: '         &#FF6C50&lД&#FF6A4C&lо&#FF6748&lн&#FF6544&lа&#FF6340&lт &#FF5E37&lУ&#FF5B33&lс&#FF592F&lл&#FF572B&lу&#FF5427&lг&#FF5223&lи'
+open_command: donate
+register_command: true
+size: 53
+items:
+  '20':
+    display_name: '         §x§E§6§1§8§3§7§lᴅ§x§D§D§1§7§3§1§lʀ§x§D§3§1§6§2§B§lᴀ§x§C§A§1§6§2§4§lɢ§x§C§0§1§5§1§E§lᴏ§x§B§7§1§4§1§8§lɴ &7%player_name%'
+    slot: 11
+    material: red_shulker_box
+    lore:
+    - '          &f     99р (навсегда)'
+    - ''
+    - '&#FAAF00&lУ&#F9A702&lн&#F99E03&lи&#F89605&lк&#F78E06&lа&#F68508&lл&#F67D0A&lь&#F5750B&lн&#F46C0D&lы&#F4640F&lе &#F25312&lв&#F14B13&lо&#F14315&lз&#F03A17&lм&#EF3218&lо&#EF2A1A&lж&#EE211C&lн&#ED191D&lо&#EC111F&lс&#EC0820&lт&#EB0022&lи:'
+    - ''
+    - '§x§F§B§5§2§0§8§l༅ &fУникальный набор ➛ &#FAAF00&l/&#F99E03&lk&#F78C07&li&#F67B0A&lt &#F35811&ld&#F14614&lr&#F03518&la&#EE231B&lg&#ED121F&lo&#EB0022&ln'
+    - '§x§F§B§5§2§0§8§l༅ &fВозможность брать киты предыдущих донатов'
+    - '§x§F§B§5§2§0§8§l༅ &fПрефикс ➛ §x§E§6§1§8§3§7§lᴅ§x§D§D§1§7§3§1§lʀ§x§D§3§1§6§2§B§lᴀ§x§C§A§1§6§2§4§lɢ§x§C§0§1§5§1§E§lᴏ§x§B§7§1§4§1§8§lɴ'
+    - ''
+    - '§x§F§B§5§2§0§8§l༅ &fПокупка на сайте ➛ &#FF6C50&lW&#FF694C&li&#FF6747&ln&#FF6443&lW&#FF623E&lo&#FF5F3A&lr&#FF5C35&ll&#FF5A31&ld&#FF572C&l.&#FF5528&lp&#FF5223&lw'
+    left_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#FF6C50&lW&#FF694C&li&#FF6747&ln&#FF6443&lW&#FF623E&lo&#FF5F3A&lr&#FF5C35&ll&#FF5A31&ld&#FF572C&l.&#FF5528&lp&#FF5223&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    right_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#FF6C50&lW&#FF694C&li&#FF6747&ln&#FF6443&lW&#FF623E&lo&#FF5F3A&lr&#FF5C35&ll&#FF5A31&ld&#FF572C&l.&#FF5528&lp&#FF5223&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    hide_enchantments: true
+    enchantments:
+    - KNOCKBACK;1
+    hide_attributes: true
+  '22':
+    display_name: '         §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ &7%player_name%'
+    slot: 21
+    material: yellow_shulker_box
+    lore:
+    - '          &f     150р (навсегда)'
+    - ''
+    - '&#EDFF50&lУ&#EEFF4E&lн&#EFFF4C&lи&#EFFF4A&lк&#F0FF48&lа&#F1FF46&lл&#F2FE44&lь&#F3FE42&lн&#F4FE40&lы&#F4FE3E&lе &#F6FE3A&lв&#F7FE37&lо&#F8FE35&lз&#F8FE33&lм&#F9FE31&lо&#FAFE2F&lж&#FBFD2D&lн&#FCFD2B&lо&#FDFD29&lс&#FDFD27&lт&#FEFD25&lи&#FFFD23&l:'
+    - ''
+    - '&e༅ &fУникальный набор ➛ &#EDFF50&l/&#EFFF4A&lk&#F2FF45&li&#F4FE3F&lt &#F8FE34&lk&#FBFE2E&li&#FDFD29&ln&#FFFD23&lg'
+    - '&e༅ &fВозможность брать киты предыдущих донатов'
+    - '&e༅ &fПрефикс ➛ §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ'
+    - ''
+    - '&e༅ &fПокупка на сайте ➛ &#EDFF50&lW&#EFFF4C&li&#F1FF47&ln&#F2FE43&lW&#F4FE3E&lo&#F6FE3A&lr&#F8FE35&ll&#FAFE31&ld&#FBFD2C&l.&#FDFD28&lp&#FFFD23&lw'
+    left_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#EDFF50&lW&#EFFF4C&li&#F1FF47&ln&#F2FE43&lW&#F4FE3E&lo&#F6FE3A&lr&#F8FE35&ll&#FAFE31&ld&#FBFD2C&l.&#FDFD28&lp&#FFFD23&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    right_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#EDFF50&lW&#EFFF4C&li&#F1FF47&ln&#F2FE43&lW&#F4FE3E&lo&#F6FE3A&lr&#F8FE35&ll&#FAFE31&ld&#FBFD2C&l.&#FDFD28&lp&#FFFD23&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    hide_enchantments: true
+    enchantments:
+    - KNOCKBACK;1
+    hide_attributes: true
+  '23':
+    display_name: '         §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ &7%player_name%'
+    slot: 13
+    material: orange_shulker_box
+    lore:
+    - '          &f     199р (навсегда)'
+    - ''
+    - '&#FFC350&lУ&#FFC04E&lн&#FFBC4C&lи&#FFB94A&lк&#FFB648&lа&#FFB246&lл&#FFAF44&lь&#FFAB42&lн&#FFA840&lы&#FFA53E&lе &#FF9E3A&lв&#FF9B37&lо&#FF9735&lз&#FF9433&lм&#FF9131&lо&#FF8D2F&lж&#FF8A2D&lн&#FF862B&lо&#FF8329&lс&#FF8027&lт&#FF7C25&lи&#FF7923&l:'
+    - ''
+    - '&6༅ &fУникальный набор ➛ &#FFC350&l/&#FFBA4A&lk&#FFB145&li&#FFA73F&lt &#FF9534&ll&#FF8C2E&lo&#FF8229&lr&#FF7923&ld'
+    - '&6༅ &fВозможность брать киты предыдущих донатов'
+    - '&6༅ &fПрефикс ➛ §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ'
+    - ''
+    - '&6༅ &fПокупка на сайте ➛ &#FFC350&lW&#FFBC4C&li&#FFB447&ln&#FFAD43&lW&#FFA53E&lo&#FF9E3A&lr&#FF9735&ll&#FF8F31&ld&#FF882C&l.&#FF8028&lp&#FF7923&lw'
+    left_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#FFC350&lW&#FFBC4C&li&#FFB447&ln&#FFAD43&lW&#FFA53E&lo&#FF9E3A&lr&#FF9735&ll&#FF8F31&ld&#FF882C&l.&#FF8028&lp&#FF7923&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    right_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#FFC350&lW&#FFBC4C&li&#FFB447&ln&#FFAD43&lW&#FFA53E&lo&#FF9E3A&lr&#FF9735&ll&#FF8F31&ld&#FF882C&l.&#FF8028&lp&#FF7923&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    hide_enchantments: true
+    enchantments:
+    - KNOCKBACK;1
+    hide_attributes: true
+  '24':
+    display_name: '         §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ &7%player_name%'
+    slot: 15
+    material: yellow_shulker_box
+    lore:
+    - '          &f     700р (навсегда)'
+    - ''
+    - '&#FFFE23&lУ&#FFFE23&lн&#FFFE23&lи&#FFFE23&lк&#FFFE23&lа&#FFFE23&lл&#FFFE23&lь&#FFFE23&lн&#FFFE23&lы&#FFFE23&lе &#FFFE23&lв&#FFFE23&lо&#FFFE23&lз&#FFFE23&lм&#FFFE23&lо&#FFFE23&lж&#FFFE23&lн&#FFFE23&lо&#FFFE23&lс&#FFFE23&lт&#FFFE23&lи&#FFFE23&l:'
+    - ''
+    - '&e༅ &fУникальный набор ➛ &#FFFE23&l/&#FFFE23&lk&#FFFE23&li&#FFFE23&lt &#FFFE23&lw&#FFFE23&li&#FFFE23&ln&#FFFE23&ln&#FFFE23&le&#FFFE23&lr'
+    - '&e༅ &fВозможность брать киты предыдущих донатов'
+    - '&e༅ &fПрефикс ➛ §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ'
+    - ''
+    - '&e༅ &fПокупка на сайте ➛ &#FFFE23&lW&#FFFE23&li&#FFFE23&ln&#FFFE23&lW&#FFFE23&lo&#FFFE23&lr&#FFFE23&ll&#FFFE23&ld&#FFFE23&l.&#FFFE23&lp&#FFFE23&lw'
+    left_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#FFFE23&lW&#FFFE23&li&#FFFE23&ln&#FFFE23&lW&#FFFE23&lo&#FFFE23&lr&#FFFE23&ll&#FFFE23&ld&#FFFE23&l.&#FFFE23&lp&#FFFE23&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    right_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#FFFE23&lW&#FFFE23&li&#FFFE23&ln&#FFFE23&lW&#FFFE23&lo&#FFFE23&lr&#FFFE23&ll&#FFFE23&ld&#FFFE23&l.&#FFFE23&lp&#FFFE23&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    hide_enchantments: true
+    enchantments:
+    - KNOCKBACK;1
+    hide_attributes: true
+  '25':
+    display_name: '         §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ &7%player_name%'
+    slot: 31
+    material: lime_shulker_box
+    lore:
+    - '          &f     999р (навсегда)'
+    - ''
+    - '&#23FF24&lУ&#25FF24&lн&#27FF24&lи&#29FF24&lк&#2BFF24&lа&#2DFF24&lл&#2EFF24&lь&#30FF24&lн&#32FF24&lы&#34FF24&lе &#38FF24&lв&#3AFF23&lо&#3CFF23&lз&#3EFF23&lм&#40FF23&lо&#42FF23&lж&#43FF23&lн&#45FF23&lо&#47FF23&lс&#49FF23&lт&#4BFF23&lи&#4DFF23&l:'
+    - ''
+    - '§x§5§E§F§F§0§0§l༅ &fУникальный набор ➛ &#23FF24&l/&#27FF24&lk&#2BFF24&li&#2EFF24&lt &#36FF24&ls&#3AFF23&lp&#3EFF23&lo&#42FF23&ln&#45FF23&ls&#49FF23&lo&#4DFF23&lr'
+    - '§x§5§E§F§F§0§0§l༅ &fВозможность брать киты предыдущих донатов'
+    - '§x§5§E§F§F§0§0§l༅ &fПрефикс ➛ §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ'
+    - ''
+    - '§x§5§E§F§F§0§0§l༅ &fПокупка на сайте ➛ &#23FF24&lW&#27FF24&li&#2BFF24&ln&#30FF24&lW&#34FF24&lo&#38FF24&lr&#3CFF23&ll&#40FF23&ld&#45FF23&l.&#49FF23&lp&#4DFF23&lw'
+    left_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#23FF24&lW&#27FF24&li&#2BFF24&ln&#30FF24&lW&#34FF24&lo&#38FF24&lr&#3CFF23&ll&#40FF23&ld&#45FF23&l.&#49FF23&lp&#4DFF23&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    right_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ &#23FF24&lW&#27FF24&li&#2BFF24&ln&#30FF24&lW&#34FF24&lo&#38FF24&lr&#3CFF23&ll&#40FF23&ld&#45FF23&l.&#49FF23&lp&#4DFF23&lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    hide_enchantments: true
+    enchantments:
+    - KNOCKBACK;1
+    hide_attributes: true
+  '26':
+    display_name: '         §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ &7%player_name%'
+    slot: 23
+    material: orange_shulker_box
+    lore:
+    - '          &f     500р (навсегда)'
+    - ''
+    - '§x§F§F§C§D§5§0§lУ§x§F§F§C§D§4§C§lн§x§F§F§C§D§4§8§lи§x§F§F§C§D§4§4§lк§x§F§F§C§D§4§0§lа§x§F§F§C§D§3§C§lл§x§F§F§C§E§3§7§lь§x§F§F§C§E§3§3§lн§x§F§F§C§E§2§F§lы§x§F§F§C§E§2§B§lе §x§F§F§C§E§2§3§lв§x§F§F§C§E§2§3§lо§x§F§F§C§E§2§3§lз§x§F§F§C§E§2§3§lм§x§F§F§C§E§2§3§lо§x§F§F§C§E§2§3§lж§x§F§F§C§E§2§3§lн§x§F§F§C§E§2§3§lо§x§F§F§C§E§2§3§lс§x§F§F§C§E§2§3§lт§x§F§F§C§E§2§3§lи§x§F§F§C§E§2§3§l:'
+    - ''
+    - '&6༅ &fУникальный набор ➛ §x§F§F§C§D§5§0§l/§x§F§F§C§D§4§7§lk§x§F§F§C§D§3§E§li§x§F§F§C§E§3§5§lt §x§F§F§C§E§2§3§ls§x§F§F§C§E§2§3§lu§x§F§F§C§E§2§3§lm§x§F§F§C§E§2§3§lm§x§F§F§C§E§2§3§le§x§F§F§C§E§2§3§lr'
+    - '&6༅ &fВозможность брать киты предыдущих донатов'
+    - '&6༅ &fПрефикс ➛ §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ'
+    - ''
+    - '&6༅ &fПокупка на сайте ➛ §x§F§F§C§D§5§0§lW§x§F§F§C§D§4§7§li§x§F§F§C§D§3§E§ln§x§F§F§C§E§3§5§lW§x§F§F§C§E§2§C§lo§x§F§F§C§E§2§3§lr§x§F§F§C§E§2§3§ll§x§F§F§C§E§2§3§ld§x§F§F§C§E§2§3§l.§x§F§F§C§E§2§3§lp§x§F§F§C§E§2§3§lw'
+    left_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ §x§F§F§C§D§5§0§lW§x§F§F§C§D§4§7§li§x§F§F§C§D§3§E§ln§x§F§F§C§E§3§5§lW§x§F§F§C§E§2§C§lo§x§F§F§C§E§2§3§lr§x§F§F§C§E§2§3§ll§x§F§F§C§E§2§3§ld§x§F§F§C§E§2§3§l.§x§F§F§C§E§2§3§lp§x§F§F§C§E§2§3§lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    right_click_commands:
+    - '[message] &fКупить донат, на сайте ➛ §x§F§F§C§D§5§0§lW§x§F§F§C§D§4§7§li§x§F§F§C§D§3§E§ln§x§F§F§C§E§3§5§lW§x§F§F§C§E§2§C§lo§x§F§F§C§E§2§3§lr§x§F§F§C§E§2§3§ll§x§F§F§C§E§2§3§ld§x§F§F§C§E§2§3§l.§x§F§F§C§E§2§3§lp§x§F§F§C§E§2§3§lw'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[close]'
+    hide_enchantments: true
+    enchantments:
+    - KNOCKBACK;1
+    hide_attributes: true
+  '49':
+    display_name: '&c⏵ &fНажмите, чтобы вернуться,&r'
+    lore: 
+    - '&f      в Главное меню'
+    slot: 49
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJkZDExZGEwNDI1MmY3NmI2OTM0YmMyNjYxMmY1NGYyNjRmMzBlZWQ3NGRmODk5NDEyMDllMTkxYmViYzBhMiJ9fX0=
+    left_click_commands:
+    - '[openguimenu] menu_menu'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    right_click_commands:
+    - '[openguimenu] menu_menu'
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+  '033333333':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 0
+    material: red_stained_glass_pane 
+    hide_attributes: true
+  '11111111111':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 1
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '2':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 2
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '34324':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 3
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '443':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 4
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '548586487476':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 5
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '698988675':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 6
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '79899898':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 7
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '83223254':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 8
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '94343434343':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 9
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '14343437':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 17
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4318':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 18
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '277777777777777777777':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 27
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '3232323zx4':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 26
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '3aaaaaaaaaaaaaaaaaaaaa5':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 35
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '3dddddddddddddddddddddd6':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 36
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4fff4333333333333333d':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 44
+    material: red_stained_glass_pane
+    hide_attributes: true
+  'asassa4sasa5323':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 45
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4xcxcxcx6':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 46
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '4rea34wrfae7':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 47
+    material: red_stained_glass_pane
+    hide_attributes: true
+  'aresrrfc48':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 48
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '50aaare':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 50
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '5fdzsfzfdsf3awr51':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 51
+    material: red_stained_glass_pane
+    hide_attributes: true
+  '5sffeer32':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 52
+    material: red_stained_glass_pane
+    hide_attributes: true
+  'zxxxzsd53':
+    display_name: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§9§4§C§lɪ§x§F§F§6§7§4§7§lɴ§x§F§F§6§4§4§3§lᴡ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§F§3§A§lʀ§x§F§F§5§C§3§5§lʟ§x§F§F§5§A§3§1§lᴅ§x§F§F§5§7§2§C§l.§x§F§F§5§5§2§8§lᴘ§x§F§F§5§2§2§3§lᴡ'
+    slot: 53
+    material: red_stained_glass_pane
+    hide_attributes: true

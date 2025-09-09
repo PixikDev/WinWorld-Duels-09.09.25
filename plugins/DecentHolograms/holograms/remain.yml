@@ -1,0 +1,12 @@
+location: ffa:14.430:43.743:0.503
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fДо восстановления территории&7: &c%regenarena_timeleft%'
+    height: 0.3
+  actions: {}

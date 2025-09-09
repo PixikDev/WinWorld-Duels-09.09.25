@@ -1,0 +1,517 @@
+# DO NOT EDIT THIS VALUE!
+config-version: 11
+
+# Define placeholders usable in any message below.
+# Example: Adding 'PREFIX: "[Cool]"' below and then putting '{PREFIX}' in a message will display '[Cool]' when the message is sent in game.
+STRINGS:
+  PREFIX: '&cДуэли &7»'
+  LINE: '&c&l&m----------------------------------------------------------------&r'
+  HALF_LINE: '&c&l&m----------------&r'
+  FAIL_PREFIX: '&fОшибка при старте матча:&c'
+
+
+GENERAL:
+  'true': '&atrue'
+  'false': '&cfalse'
+  enabled: '&aВключено'
+  disabled: '&cВыключено'
+  not-selected: Не выбрано
+  random: Рандомный
+  none: никто
+  kit-selector: Выбор комплекта
+  arena-selector: Выбор арены
+  item-betting: Ставки на предметы
+  betting: Ставки
+
+
+ERROR:
+  no-permission: '{PREFIX} &fИзвините,но у вас не достаточно прав'''
+  data:
+    load-failure: '{PREFIX} &fНе удалось загрузить статистику вашей дуели. Пожалуйста
+      перезайдите.'
+    not-loaded: '{PREFIX} &fПользователь не прогружен, повторите попытку позже.'
+    not-found: '{PREFIX} &c%name% не имеет статистики.'
+  top:
+    no-data-available: '{PREFIX} &fДанных нет.'
+  player:
+    not-found: '{PREFIX} Этот игрок не найден'
+    no-longer-online: '{PREFIX} &fИгрок не в сети.'
+  arena:
+    not-found: '{PREFIX} &fНет арены с названием &c''%name%''.'
+    already-exists: '{PREFIX} &fАрена с именем &c''%name%''&f уже существует.'
+    delete-failure: '{PREFIX} &fНевозможно удалить арену которая в настоящее время
+      используется. Сначала отключите её, используя команду &c''/duels toggle %name%'''
+    invalid-position: '{PREFIX} &cПозиция должна быть 1 или 2.'
+    no-position-set: '{PREFIX} &cНа арене ''%name%'' не установлены позиции.'
+  kit:
+    not-found: '{PREFIX} &fНабора с именем &c''%name%''&f не существует.'
+    already-exists: '{PREFIX} &fНабор с именем &c''%name%''&f уже существует.'
+    empty-hand: '{PREFIX} &fДля использования этой команды вы должны держать предметы
+      инвентаре.'
+  duel:
+    is-self: '{PREFIX} &fВы не можете вызвать самого себя на дуэль.'
+    inventory-not-empty: '{PREFIX} &fДля использования этой команды необходимо очистить
+      инвентарь.'
+    in-creative-mode: '{PREFIX} &fВы не можете учавствовать в дуэли в &cТворческом&f
+      режиме.'
+    in-blacklisted-world: '{PREFIX} &cВ этом мире нельзя сражаться на дуэли.'
+    is-tagged: '{PREFIX} &cВы не можете участвовать в дуэли, пока вы помечены как боец.'
+    not-in-duelzone: '{PREFIX} &fВы можете учавствовать в дуэлях только в регионах:
+      &c%regions%'
+    requests-disabled: '{PREFIX} &c%name%&f в настоящее время не принимает запросы
+      на поединки.'
+    already-has-request: '{PREFIX} &fУ вас уже есть запрос, отправленный &c%name%.'
+    no-request: '{PREFIX} &fУ вас нет запроса от &c%name%.'
+    already-in-match:
+      sender: '{PREFIX} &fВы не можете сделать это, пока находитесь на дуэли.'
+      target: '{PREFIX} &c%name%&f уже на дуэли.'
+    already-in-queue: '{PREFIX} &cЭто невозможно сделать, находясь в очереди.'
+    prevent-teleportation: '{PREFIX} &fНевозможно телепортироваться к игроку на дуэли.'
+    mode-unselected: '{PREFIX} &cВам необходимо либо выбрать комплект, либо включить режим собственного инвентаря.'
+    mode-fixed: '{PREFIX} &cВам не разрешено отключать режим собственного инвентаря..'
+  spectate:
+    already-spectating:
+      sender: '{PREFIX} &fВы не можете делать это в режиме зрителя.'
+      target: '{PREFIX} &c%name%&f находится в режиме зрителя.'
+    not-in-match: '{PREFIX} &c%name%&f не в дуэли.'
+  setting:
+    disabled-option: '{PREFIX} &fОпция &c%option%&f в настоящее время отключена.'
+    arena-not-applicable: '{PREFIX} &cВы не можете использовать комплект %kit% на арене %arena%.'
+  inventory-view:
+    not-a-uuid: '{PREFIX} &c%input%&f недействительный UUID.'
+    not-found: '{PREFIX} &fНет инвентаря с UUID &c''%uuid%'''
+  queue:
+    not-found: '{PREFIX} &cОчереди с набором %kit% и ставкой %bet_amount%$ не существует.'
+    already-exists: '{PREFIX} &cОчередь с набором ''%kit%'' и ставкой %bet_amount%$ уже существует.'
+    already-in: '{PREFIX} &cВы уже в очереди!'
+    not-in-queue: '{PREFIX} &cВы не в очереди.'
+    not-enough-money: '{PREFIX} &cВам необходимо %bet_amount%$, чтобы присоединиться к этой очереди.'
+    no-queues-available: '{PREFIX} &cОчереди отсутствуют.'
+  sign:
+    not-a-sign: '{PREFIX} &cБлок, на который вы смотрите, — это не знак!'
+    not-found: '{PREFIX} &cЭтот знак не является знаком очереди!'
+    already-exists: '{PREFIX} &cЭтот знак уже является знаком очереди! Чтобы удалить, используйте
+команду ''/duels delsign'''
+    cancel-break: '{PREFIX} &cВы не можете вручную сломать знак очереди! Пожалуйста, используйте команду ''/duels delsign'''
+  sound:
+    not-found: '{PREFIX} &cЗвука с таким названием не существует ''%name%''.'
+  command:
+    invalid-sub-command: '{PREFIX} &c''%argument%'' не является допустимой подкомандой. Пожалуйста, введите ''/%command%'' для помощи.'
+    invalid-option: '{PREFIX} &c''%option%''&f недоступная опция'
+    invalid-action: '{PREFIX} &c''%action%'' не является допустимым действием. Доступные действия
+      are: %available_actions%'
+    not-enough-money: '{PREFIX} &fУ вас недостаточно денег, чтобы делать ставки!'
+    lobby-save-failure: '{PREFIX} &fНе удалось сохранить расположение в лобби. Дополнительную
+      информацию см. в консоли.'
+    name-not-alphanumeric: '{PREFIX} &c''%input%''&f не является буквенно-цифровым.'
+
+
+COMMAND:
+  duel:
+    usage:
+    - '&c&l&m----------------------------------------------------------------&r'
+    - '&c/duel &f(&cник&f) - &fВызвать игрока на поединок'
+    - '&c/duel stats &f(&cник&f) - посмотреть статистику игрока'
+    - '&c/duel toggle &f- отключить запросы на поединки'
+    - '&c&l&m----------------------------------------------------------------&r'
+    request:
+      send:
+        sender:
+        - '&c&l&m----------------------------------------------------------------&r'
+        - '&cЗапрос на дуэль успешно отправлен.'
+        - '&c➜ &fНик: &c%name%'
+        - '&c➜ &fНабор: &c%kit%'
+        - '&c➜ &fСтавка: &c%bet_amount%$'
+        - '&c&l&m----------------------------------------------------------------&r'
+        receiver:
+        - '&c&l&m----------------------------------------------------------------&r'
+        - '&cУ вас есть новый запрос на дуэль!'
+        - '&c➜ &fНик: &c%name%'
+        - '&c➜ &fНабор: &c%kit%'
+        - '&c➜ &fСтавка: &c%bet_amount%$'
+        - '&c&l&m----------------------------------------------------------------&r'
+        clickable-text:
+          info:
+            text: '&fНажмите что-бы '
+            hover-text: ''
+          accept:
+            text: '&f(&aПРИНЯТЬ) '
+            hover-text: '&fНажмите сюда что-бы &aпринять&f вызов'
+          deny:
+            text: '&f(&cОТКЛОНИТЬ&F)'
+            hover-text: '&fНажмите сюда что-бы &cотклонить&f вызов.'
+          extra:
+            text: '{LINE}'
+            hover-text: ''
+      accept:
+        sender: '{PREFIX} &c%name%&f принял ваш запрос на дуэль.'
+        receiver: '{PREFIX} &fВы приняли запрос на дуэль с игроком &c%name%'
+      deny:
+        sender: '{PREFIX} &fВаш запрос на дуэль к &c%name%&f был отклонен.'
+        receiver: '{PREFIX} &fВы отказались от дуэли с &c%name%'
+    stats:
+      displayed:
+      - '{LINE}'
+      - '&fСтатистика &c%name%&f:'
+      - '&fПобед: &c%wins%'
+      - '&fПроигрышей: &c%losses%'
+      - '&fПобеда/Проигрыш: &c%wl_ratio%'
+      - '&fЗапросы: &c%requests_enabled%'
+      # NOTE: Ratings will only display if either 'display-kit-ratings' or 'display-nokit-rating' is enabled in the configuration.
+      rating:
+        header: '&fСтатистика по наборам'
+        format: '&c%kit%&f: &c%rating%'
+        footer: ''
+      # NOTE: Past matches will only display if 'display-past-matches' is enabled in the configuration.
+      match:
+        header: '&fПоследние дуэли:'
+        format: '&c%winner% &fvs &c%loser% &f[Наведи на меня!]'
+        hover-text:
+        - '&fНабор: &c%kit%'
+        - '&fДлительность: &c%duration%'
+        - '&fВремя: &c%time%&f назад'
+        - '&fHP: &c%health%♥'
+        footer: '{LINE}'
+    toggle:
+      enabled: '{PREFIX} &fТеперь вы &cполучаете&f запросы на дуэль.'
+      disabled: '{PREFIX} &fТеперь вы &cне получаете&f запросы на дуэль.'
+    top:
+      next-update: '{PREFIX} &fПослее обновление: &f%remaining%'
+      header: '{HALF_LINE} &fТоп &f10 &f%type% {HALF_LINE}'
+      display-format: '&e%rank%. &c%name% &e- &f%score% &f%identifier%'
+      footer: '{HALF_LINE} &fТоп &f10 &f%type% {HALF_LINE}'
+
+  duels:
+    usage:
+    - '{LINE}'
+    - '&f/%command% help &e- &fОтображает эту страницу.'
+    - '&f/%command% help arena &e- &fОтображает список команд арены.'
+    - '&f/%command% help kit &e- &fОтображает список команд набора.'
+    - '&f/%command% help queue &e- &fОтображает список команд очереди.'
+    - '&f/%command% help sign &e- &fОтображает список команд жестов.'
+    - '&f/%command% help user &e- &fОтображает список команд редактирования пользователя.'
+    - '&f/%command% help extra &e- &fОтображает список дополнительных команд.'
+    - '{LINE}'
+    help:
+      arena:
+      - '{HALF_LINE} &fКоманды арены {HALF_LINE}'
+      - '&f/%command% create [name] &e- &fСоздает арену с указанным именем.'
+      - '&f/%command% set [name] [1|2] &e- &fУстанавливает позицию телепортации арены.'
+      - '&f/%command% delete [name] &e- &fУдаляет арену.'
+      - '&f/%command% info [name] &e- &fОтображает информацию о выбранной арене.'
+      - '&f/%command% toggle [name] &e- &fВключает или выключает арену..'
+      - '&f/%command% list &e- &fОтображает список арен.'
+      - '{HALF_LINE} &fКоманды арены {HALF_LINE}'
+      kit:
+      - '{HALF_LINE} &fКоманды набора {HALF_LINE}'
+      - '&f/%command% savekit [name] &e- &fСохраняет комплект с указанным именем.'
+      - '&f/%command% loadkit [name] &e- &fЗагружает выбранный комплект в ваш инвентарь.'
+      - '&f/%command% deletekit [name] &e- &fУдаляет комплект.'
+      - '&f/%command% setitem [name] &e- &fУстанавливает отображаемый элемент для выбранного комплекта.'
+      - '&f/%command% useoption [kit] [usepermission:arenaspecific] &e- &fВключить или отключить параметры для комплекта.'
+      - '&f/%command% list &e- &fОтображает список комплектов.'
+      - '{HALF_LINE} &fКоманды набора {HALF_LINE}'
+      queue:
+      - '{HALF_LINE} &fКоманды знака очереди {HALF_LINE}'
+      - '&f/%command% createqueue [bet] &e- &fСоздает очередь со ставкой.'
+      - '&f/%command% createqueue [bet] [kit] &e- &fСоздает очередь со ставкой и комплектом.'
+      - '&f/%command% deletequeue &e- &fУдаляет очередь со ставкой и комплектом.'
+      - '&f/%command% list &e- &fОтображает список доступных очередей.'
+      - '{HALF_LINE} &fКоманды знака очереди {HALF_LINE}'
+      sign:
+      - '{HALF_LINE} &fКоманды знака очереди {HALF_LINE}'
+      - '&f/%command% addsign [bet] &e- &fСоздает знак очереди со ставкой.'
+      - '&f/%command% addsign [bet] [kit] &e- &fСоздает знак очереди со ставкой и
+комплектом.'
+      - '&f/%command% delsign &e- &fУдаляет знак очереди, на который вы смотрите.'
+      - '&f/%command% list &e- &fОтображает список знаков очереди.'
+      - '{HALF_LINE} &fКоманды знака очереди {HALF_LINE}'
+      user:
+      - '{HALF_LINE} &fсУстанавливает рейтинг игрока
+для комплекта. {HALF_LINE}'
+      - '&f/%command% setrating [name] [kit] [amount] &e- &fУстанавливает рейтинг игрока
+для комплекта.'
+      - '&f/%command% edit [name] [wins|losses] [amount] &e- &fУстанавливает выигрыши или проигрыши игрока на указанную сумму..'
+      - '&f/%command% resetrating [name] [kit:all] &e- &fСбрасывает рейтинг всех или указанных комплектов формы для игрока.'
+      - '&f/%command% reset [name] &e- &fСбрасывает статистику игрока.'
+      - '{HALF_LINE} &fКоманды редактирования пользователя {HALF_LINE}'
+      extra:
+      - '{HALF_LINE} &fДополнительные команды {HALF_LINE}'
+      - '&f/%command% setlobby &e- &fУстанавливает местоположение дуэльного лобби.'
+      - '&f/%command% playsound [name] &e- &fВоспроизводит выбранный звук, если он определен в
+config.'
+      - '&f/%command% reload <module> &e- &fПерезагружает плагин или указанный модуль.'
+      - '{HALF_LINE} &fДополнительные команды {HALF_LINE}'
+    create: '{PREFIX} &fАрена &c%name% &fбыла успешно создана. Для установки точек
+      появления введите &c/duels set %name% 1'
+    delete: '{PREFIX} &fАрена &c%name% &fбыла успешно удалена.'
+    set: '{PREFIX} &fПозиция &c#%position% &fна арене &c%name% &fустановлена на координатах
+      &c%location%&f.'
+    toggle: '{PREFIX} &fАрена &c%name% &fсейчас &r%state%&f.'
+    teleport: '{PREFIX} &fYou have been teleported to arena &e%name%&f.'
+    save-kit: '{PREFIX} &fНабор &c%name% &fбыл успешно сохранен.'
+    delete-kit: '{PREFIX} &fНабор &c%name% &fбыл успешно удалён.'
+    load-kit: '{PREFIX} &fНабор &c%name% &fзагружен в ваш инвентарь'
+    set-item: '{PREFIX} &fНабор &c%name%&f отображаемый предмет был изменен на ваш
+      предмет.'
+    create-queue: '{PREFIX} &fСоздана очередь с набором &c&l%kit% &f и ставкой &c%bet_amount%$&f.'
+    delete-queue: '{PREFIX} &fУдалена очередь с набором &c&l%kit% &f и ставкой &c%bet_amount%$&f.'
+    add-sign: '{PREFIX} &fСоздан знак очереди в &f%location% &fс комплектом &c&l%kit%
+&fи ставкой &c%bet_amount%$&f.'
+    del-sign: '{PREFIX} &fУдален знак очереди в &f%location% &fс комплектом &c&l%kit%
+&fи ставкой &c%bet_amount%$&f.'
+    set-lobby: '{PREFIX} &fДуэльное лобби установлено в текущем месте.'
+    lobby: '{PREFIX} &fВас телепортировали в вестибюль!'
+    edit: '{PREFIX} &c%name% %type%&f был установлен &c%amount%&f.'
+    set-rating: '{PREFIX} &c%name%&f рейтинг для комплекта &c%kit% &fбыл установлен
+      &c%rating%&f.'
+    reset-rating: '{PREFIX} &fСброс рейтинга &c%name%&f для комплекта &c%kit%&f.'
+    reset: '{PREFIX} &fСброс статистики &c%name%&f'
+    info:
+    - '{HALF_LINE} &fАрена &c%name% {HALF_LINE}'
+    - '&fИспользуется: &c%in_use%'
+    - '&fВыключена: &c%disabled%'
+    - '&fИгроков: &c%players%'
+    - '&fПозиций: &c%positions%'
+    - '{HALF_LINE} &fАрена &c%name% {HALF_LINE}'
+    list:
+    - '{LINE}'
+    - '&4Тёмно-Красный&f: Арена выключена'
+    - '&cСиния&f: Арена без мест появления'
+    - '&aЗеленый&f: Арена свободна'
+    - '&cКрасный&f: Арена используется'
+    - '&fАрены: &c%arenas%'
+    - '&fНаборы: &c%kits%'
+    - '&fОчередь: &c%queues%'
+    - '&fТаблички очереди: &c%queue_signs%'
+    - '&fЛобби дуели: &c%lobby%&f.'
+    - '{LINE}'
+
+  spectate:
+    usage:
+    - '{LINE}'
+    - '&fНаблюдать за данным игроком: &c/spectate &f<Ник>'
+    - '{LINE}'
+    start-spectate: '{PREFIX} &fВы сейчас наблюдаете за &c%name%&f.'
+    stop-spectate: '{PREFIX} &fВы больше не наблюдаете за &c%name%&f.'
+
+  sub-command-usage: '{PREFIX} &f%description%: &c/%command% %usage%'
+
+
+DUEL:
+  start-failure:
+    mode-unselected: '{FAIL_PREFIX} &cВам необходимо либо выбрать комплект, либо включить собственный инвентарь.'
+    player-is-dead: '{FAIL_PREFIX} &fНи вас, ни вашего противника нет в живых!'
+    in-blacklisted-world: '{FAIL_PREFIX} &fВы или ваш оппонент в черном списке мира!'
+    is-tagged: '{FAIL_PREFIX}&fВы или ваш противник находитесь в бою!'
+    player-moved: '{FAIL_PREFIX}&f Вы или ваш противник двигались после отправки/принятия
+      запроса!'
+    not-in-duelzone: '{FAIL_PREFIX}&f Вы или ваш противник вышли из зоны дуэли отправка/принятие запроса!'
+    in-creative-mode: '{FAIL_PREFIX}&f Вы или ваш противник в творческом режиме!'
+    no-arena-available: '{FAIL_PREFIX}&f В настоящее время арена не доступна. Пожалуйста,
+      повторите попытку позже.'
+    arena-in-use: '{FAIL_PREFIX}&f Эта арена уже используется. Выберите другую арену.'
+    arena-not-applicable: '{FAIL_PREFIX} You cannot use kit %kit% on this arena.'
+    not-enough-money: '{FAIL_PREFIX}&f У вас или у вашего оппонента нет &c%bet_amount%$'
+  prevent:
+    item-drop: '{PREFIX} &fВы не можете бросать предметы во время дуэли.'
+    command: '{PREFIX} &fВы не можете использовать &c%command%&f во время дуэли.'
+    teleportation: '{PREFIX} &fВы не можете телепортироваться во время дуэли.'
+    inventory-open: '{PREFIX} &fВы не можете открыть инвентарь, находясь на дуэли.'
+  projectile-hit-message: '{PREFIX} &c%name% &fимеет &c%health%♥&f!'
+  on-end:
+    tie: '{PREFIX} &fTie Game!'
+    plugin-disable: '{PREFIX} &cПлагин отключается! Окончание дуэли автоматически.'
+    opponent-defeat: '{PREFIX} &fИгрок &c%winner% &fпобедил игрока &c%loser%&f'
+  inventories:
+    message: '&fИнвентари (нажмите на имя для просмотра): '
+    name-color: '&c'
+  reward:
+    money:
+      message: '{PREFIX} &fВы получили &c%money%$ &fза победу против &c%name%&f!'
+      title: '&fВы выиграли &c%money%$'
+    items:
+      message: '{PREFIX} &fВы получили предметы со ставки игрока &c%name%'
+
+
+QUEUE:
+  prevent:
+    command: '&cВы не можете использовать ''%command%'', находясь в очереди.'
+  add: '{PREFIX} &fВы добавлены в очередь на набор &c&l%kit% &f и ставку &c%bet_amount%$&f. Нажмите на знак или введите команду еще раз, чтобы покинуть очередь.'
+  remove: '{PREFIX} &fВы были удалены из очереди.'
+  found-opponent: '{PREFIX} &fНайден противник: &f%name%&f! Начинаем матч с комплектом
+&c&l%kit% &fи ставкой в размере &6%bet_amount%$&f'
+
+
+SIGN:
+  format:
+  - '&c[Нажмите для входа]'
+  - '&fНабор: &c%kit%'
+  - '&fСтавка: &c%bet_amount%$'
+  - '&c%count%&f в очереди'
+
+
+SPECTATE:
+  arena-broadcast: '{PREFIX} &f%name% &fis сейчас наблюдает за матчем!'
+  match-end: '{PREFIX} &fМатч, который вы смотрели, закончился.'
+  prevent:
+    command: '&cВы не можете использовать ''%command%'' в режиме наблюдателя.'
+    teleportation: '&cВы не можете телепортироваться в режиме наблюдателя.'
+
+
+GUI:
+  settings:
+    title: Настройки дуэли
+    buttons:
+      details:
+        name: '&fДетали запроса'
+        lore:
+        - '&fОппонент: &c%opponent%'
+        - '&fНабор: &c%kit%'
+        - '&fАрена: &c%arena%'
+        - '&fСтавка: &c$%bet_amount%'
+        - '&fСтавка предметами: &c%item_betting%'
+        - ' '
+        - '&fЧтобы изменить сумму'
+        - '&fставки, введите'
+        - '&c/duel %opponent% &f<Кол-во>'
+      kit-selector:
+        name: '&cВыбор комплекта'
+        lore:
+        - '&fВыбранный комплект: &c%kit%'
+        - ' '
+        - '&aНажмите что-бы изменить комплект!'
+        lore-no-permission:
+        - '&cУ вас не достаточно прав для'
+        - '&cиспользование этой опции.'
+      use-own-inventory:
+        name: '&cИспользовать собственный инвентарь'
+        lore:
+        - '&7Собственный инвентарь: &r%own_inventory%'
+        - ' '
+        - '&cНажмите, чтобы переключить собственный инвентарь!'
+        lore-no-permission:
+        - '&cУ вас не достаточно прав для'
+        - '&cиспользование этой опции.'
+      arena-selector:
+        name: '&cВыбор арены'
+        lore:
+        - '&fВыбранная арена: &c%arena%'
+        - ' '
+        - '&aНажмите что-бы сменить арену'
+        lore-no-permission:
+        - '&cУ вас не достаточно прав для'
+        - '&cиспользованния данной опции'
+      item-betting:
+        name: '&cРазрешить ставку предметами'
+        lore:
+        - '&fСтавка предметами: &c%item_betting%'
+        - ' '
+        - '&aНажмите, чтобы выключить ставку предметами!'
+        lore-no-permission:
+        - '&cУ вас не достаточно прав для'
+        - '&cиспользованния данной опции'
+      send:
+        name: '&aОТПРАВИТЬ ЗАПРОС'
+      cancel:
+        name: '&cОТМЕНА'
+  kit-selector:
+    title: Выбор набора
+    buttons:
+      previous-page:
+        name: '&cПредыдущая страница'
+      next-page:
+        name: '&cСледующая страница'
+      empty:
+        name: '&cЭта страница пуста.'
+  arena-selector:
+    title: Выбор арены
+    buttons:
+      arena:
+        name: '&c%name%'
+        lore-available:
+        - '&fСостояние: &aДоступна'
+        lore-unavailable:
+        - '&fСостояние: &cНедоступна'
+      previous-page:
+        name: '&cПредыдущая страница'
+      next-page:
+        name: '&cСледующая страница'
+      empty:
+        name: '&cЭта страница пуста.'
+  queues:
+    title: Доступные очереди
+    buttons:
+      queue:
+        name: '&c&l%kit%'
+        lore:
+        - '&fСтавка: &c%bet_amount%$'
+        - '&fВ очереди: &f%players%'
+        - ' '
+        - '&a&lНажмите, чтобы встать в очередь!'
+      previous-page:
+        name: '&cПредыдущая страница'
+      next-page:
+        name: '&cСледующая страница'
+      empty:
+        name: '&cЭта страница пуста.'
+  item-betting:
+    title: Победитель получает все!
+    buttons:
+      head:
+        name: '&c%name%'
+      state:
+        name-ready: '&aГОТОВ'
+        name-not-ready: '&cНЕ ГОТОВ'
+      details:
+        name: '&fДетали матча'
+        lore:
+        - '&fНабор: &c%kit%'
+        - '&fАрена: &c%arena%'
+        - '&fСтавка: &c$%bet_amount%'
+      cancel:
+        name: '&c&lНажмите что-бы отменить'
+        lore:
+        - '&fНажмите или закройте инвентарь'
+        - '&fдля отмены матча'
+  inventory-view:
+    title: '&c%name%'
+    buttons:
+      head:
+        name: '&c%name%'
+      potion-counter:
+        name: '&c%potions%'
+      effects:
+        name: '&fЭффекты зелий:'
+        lore-format: '&c%type% %amplifier% (%duration%s)'
+      hunger:
+        name: '&c%hunger%&f еды'
+      health:
+        name: '&c%health%&f ♥'
+  options:
+    title: 'Кит: %kit%'
+    buttons:
+      option:
+        name: '&b%name%'
+        lore:
+        - ' '
+        - '&7Статус: &r%state%'
+        - ' '
+        - '&r&lЩЕЛКНИТЕ ДЛЯ ПЕРЕКЛЮЧЕНИЯ'
+  bind:
+    title: 'Кит: %kit%'
+    buttons:
+      arena:
+        name: '&c%arena%'
+        lore-bound:
+        - '&7Связанные наборы: &3%kits%'
+        - ' '
+        - '&c&lГРАНИЦА'
+        - ' '
+        - '&r&lЩЕЛКНИТЕ ДЛЯ ПЕРЕКЛЮЧЕНИЯ'
+        lore-not-bound:
+        - '&7Связанные наборы: &3%kits%'
+        - ' '
+        - '&c&lНЕ СВЯЗАН'
+        - ' '
+        - '&r&lЩЕЛКНИТЕ ДЛЯ ПЕРЕКЛЮЧЕНИЯ'

@@ -1,0 +1,5 @@
+world: "ffa"
+rg-name: "ffaarena"
+interval: 60 # Обновление арены
+regen: "&cАрена &8» &fАрена &aобновлена&f!"
+msg: "&cАрена &8» &fОбновление через %n%&f!"

@@ -1,0 +1,624 @@
+# 
+# Плагин был разработан командой разработчиков студии "MoonStudio" и является их гордостью.
+# По любым вопросам просьба клиентам незамедлительно обращаться в сообщения сообщества.
+# Vk: vk.com/moonstudio
+Key: ''
+CASE-SENSITIVE-NAMES: false
+DEFAULT_HOLOGRAM:
+- §7§k|||| §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+  §7§k||||
+- §x§F§F§6§C§5§0§lБ§x§F§F§6§9§4§B§lе§x§F§F§6§6§4§6§lс§x§F§F§6§3§4§1§lп§x§F§F§6§0§3§C§lл§x§F§F§5§E§3§7§lа§x§F§F§5§B§3§2§lт§x§F§F§5§8§2§D§lн§x§F§F§5§5§2§8§lы§x§F§F§5§2§2§3§lе
+  §x§F§F§6§C§5§0§lН§x§F§F§6§8§4§9§lа§x§F§F§6§3§4§1§lг§x§F§F§5§F§3§A§lр§x§F§F§5§B§3§2§lа§x§F§F§5§6§2§B§lд§x§F§F§5§2§2§3§lы
+- §x§F§F§6§C§5§0§l╚═══ §x§F§F§6§C§5§0§l/§x§F§F§6§7§4§7§lᴄ§x§F§F§6§2§3§E§lᴏ§x§F§F§5§C§3§5§lᴅ§x§F§F§5§7§2§C§lᴇ§x§F§F§5§2§2§3§ls
+  ═══╝
+HOLO-HEIGHT-Y: 2
+HISTORY:
+  ENABLED: false
+  EMPTY_ITEM_ID_DEFAULT: AIR
+  FORMAT:
+    NAME: '&a&l{player}'
+    LORE:
+    - ''
+    - ' Дата: &6&l{date}'
+    - ' Время: &6&l{time}'
+    - ' Выигрыш: {prize}'
+    - ''
+GUI:
+  ROWS: 6
+  TITLE: '                §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы'
+  CASES_ITEMS:
+    winiks:
+      ID: red_shulker_box
+      SLOT: 21
+      NAME: '&c&lКейс с виниками'
+      LORE:
+      - '&fКоличество кейсов ⋆ &c&l%cases_winiks%'
+      - ''
+      - 'В кейсе может выпасть:'
+      - '&c༅ &c10 &rꐃ'
+      - '&c༅ &c30 &rꐃ'
+      - '&c༅ &c45 &rꐃ'
+      - '&c༅ &c60 &rꐃ'
+      - '&c༅ &c80 &rꐃ'
+      - '&c༅ &c100 &rꐃ'
+      - '&c༅ &c150 &rꐃ'
+      - '&c༅ &c300 &rꐃ'
+      - '&c༅ &c500 &rꐃ'
+      - '&c༅ &c1000 &rꐃ'
+      - '&c༅ &c4000 &rꐃ'
+      - ''
+      - '&c&l&nВИНИКИ ПОСЛЕ ВАЙПА ОСТАЮТСЯ!!!!!'
+      - ''
+      - '&c&l&nВ КЕЙСАХ НЕТ НИКАКОЙ ПОДКРУТКИ!!!!!'
+      - ''
+      - '&c&l&nНАГРАДА В КЕЙСАХ ВЫДАЁТСЯ &7&l&n(ОБМАНА НЕТ!)'
+      - ''
+      - '&fПокупка на сайте ➣ &c&lWinWorld.pw'
+    donate:
+      ID: red_shulker_box
+      SLOT: 22
+      NAME: '&c&lКейс с донатом'
+      LORE:
+      - '&fКоличество кейсов ⋆ &c&l%cases_donate%'
+      - ''
+      - 'В кейсе может выпасть:'
+      - '&c༅ §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ
+        &7&l(НАВСЕГДА)'
+      - '&c༅ §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ
+        &7&l(НАВСЕГДА)'
+      - '&c༅ §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ
+        &7&l(НАВСЕГДА)'
+      - '&c༅ §x§2§3§F§D§F§F§ls§x§1§C§F§D§F§1§lᴘ§x§1§5§F§E§E§4§lʀ§x§0§E§F§E§D§6§lɪ§x§0§7§F§F§C§9§lɴ§x§0§0§F§F§B§B§lɢ
+        &7&l(НАВСЕГДА)'
+      - '&c༅ §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ  &7&l(НАВСЕГДА)'
+      - '&c༅ §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ
+        &7&l(НАВСЕГДА)'
+      - ''
+      - '&c&l&nДОНАТ ПОСЛЕ ВАЙПА ОСТАЁТСЯ!!!!!'
+      - ''
+      - '&c&l&nВ КЕЙСАХ НЕТ НИКАКОЙ ПОДКРУТКИ!!!!!'
+      - ''
+      - '&c&l&nНАГРАДА В КЕЙСАХ ВЫДАЁТСЯ &7&l&n(ОБМАНА НЕТ!)'
+      - ''
+      - '&fПокупка на сайте ➣ &c&lWinWorld.pw'
+    kits:
+      ID: red_shulker_box
+      SLOT: 23
+      NAME: '&c&lКейс с китами'
+      LORE:
+      - '&fКоличество кейсов ⋆ &c&l%cases_kits%'
+      - ''
+      - 'В кейсе может выпасть:'
+      - '&c༅ &e&lКит §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ'
+      - '&c༅ &e&lКит §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ'
+      - '&c༅ &e&lКит §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ'
+      - '&c༅ &e&lКит §x§2§3§F§D§F§F§ls§x§1§C§F§D§F§1§lᴘ§x§1§5§F§E§E§4§lʀ§x§0§E§F§E§D§6§lɪ§x§0§7§F§F§C§9§lɴ§x§0§0§F§F§B§B§lɢ'
+      - '&c༅ &e&lКит §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ'
+      - '&c༅ &e&lКит §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ'
+      - ''
+      - '&c&l&nКИТЫ ПОСЛЕ ВАЙПА ПРОПАДАЮТ!!!!!'
+      - ''
+      - '&c&l&nВ КЕЙСАХ НЕТ НИКАКОЙ ПОДКРУТКИ!!!!!'
+      - ''
+      - '&c&l&nНАГРАДА В КЕЙСАХ ВЫДАЁТСЯ &7&l&n(ОБМАНА НЕТ!)'
+      - ''
+      - '&fПокупка на сайте ➣ &c&lWinWorld.pw'
+    panel1:
+      ID: red_stained_glass_pane
+      SLOT: 0
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel2:
+      ID: red_stained_glass_pane
+      SLOT: 1
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel3:
+      ID: red_stained_glass_pane
+      SLOT: 2
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel4:
+      ID: red_stained_glass_pane
+      SLOT: 3
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel5:
+      ID: red_stained_glass_pane
+      SLOT: 4
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel6:
+      ID: red_stained_glass_pane
+      SLOT: 5
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel7:
+      ID: red_stained_glass_pane
+      SLOT: 6
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel8:
+      ID: red_stained_glass_pane
+      SLOT: 7
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel9:
+      ID: red_stained_glass_pane
+      SLOT: 8
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel10:
+      ID: red_stained_glass_pane
+      SLOT: 9
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel11:
+      ID: red_stained_glass_pane
+      SLOT: 17
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel12:
+      ID: red_stained_glass_pane
+      SLOT: 18
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel13:
+      ID: red_stained_glass_pane
+      SLOT: 26
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel14:
+      ID: red_stained_glass_pane
+      SLOT: 27
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel15:
+      ID: red_stained_glass_pane
+      SLOT: 35
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel16:
+      ID: red_stained_glass_pane
+      SLOT: 36
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel17:
+      ID: red_stained_glass_pane
+      SLOT: 44
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel18:
+      ID: red_stained_glass_pane
+      SLOT: 45
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel19:
+      ID: red_stained_glass_pane
+      SLOT: 46
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel20:
+      ID: red_stained_glass_pane
+      SLOT: 47
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel21:
+      ID: red_stained_glass_pane
+      SLOT: 48
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel22:
+      ID: red_stained_glass_pane
+      SLOT: 49
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel23:
+      ID: red_stained_glass_pane
+      SLOT: 50
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel24:
+      ID: red_stained_glass_pane
+      SLOT: 51
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel25:
+      ID: red_stained_glass_pane
+      SLOT: 52
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+    panel26:
+      ID: red_stained_glass_pane
+      SLOT: 53
+      NAME: '§x§F§F§6§C§5§0§lᴡ§x§F§F§6§8§4§A§lɪ§x§F§F§6§5§4§3§lɴ§x§F§F§6§1§3§D§lᴡ§x§F§F§5§D§3§6§lᴏ§x§F§F§5§9§3§0§lʀ§x§F§F§5§6§2§9§lʟ§x§F§F§5§2§2§3§lᴅ'
+  DEFAULT_ITEMS: {}
+MESSAGES:
+  NO_PERMISSIONS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fУ вас недостаточно прав!
+  HELP:
+  - ''
+  - '&c&lКейсы - winworld &x&F&F&0&0&0&0&l❤'
+  - ''
+  - Выдать кейсы игроку - &c&l/cases give [ник] [название_кейса] [количество]
+  - Установить кейсы игроку - &c&l/cases set [ник] [название_кейса] [количество]
+  - Отнять кейсы у игрока - &c&l/cases delete [ник] [название_кейса] [количество]
+  - Установить кейс - &c&l/cases setcase [направление, x или z]
+  - Удалить последний установленный кейс - &c&l/cases delcase
+  - ''
+  NOT_NUMERIC: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы неправильно ввели число
+  COMMAND_GIVE_USE: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы неправильно ввели команду, посмотрите ее использование - &c&l/cases
+  COMMAND_SET_USE: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы неправильно ввели команду, посмотрите ее использование - &c&l/cases
+  COMMAND_DELETE_USE: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы неправильно ввели команду, посмотрите ее использование - &c&l/cases
+  COMMAND_SETCASE_USE: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы неправильно ввели команду, посмотрите ее использование - &c&l/cases
+  COMMAND_GIVE_SUCCESS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы выдали игроку {player}&f {amount} {case}&f кейсов
+  COMMAND_SET_SUCCESS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы установили игроку &c&l{player}&f &c&l{amount} {case}&f кейсов
+  COMMAND_DELETE_SUCCESS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы отняли у игрока {player} {amount} {case}&f кейсов
+  COMMAND_SETCASE_SUCCESS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы успешно установили кейс по направлению вращения &c&l{direction}
+  COMMAND_DELCASE_SUCCESS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы успешно удалили локацию последнего кейса
+  COMMAND_DELCASE_NOT_FOUND: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fНа данный момент не установлен ещё ни один кейс
+  CASE_NOT_LOADED: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fНЕ ТЫКАЙ НА МЕНЯ
+  CASE_IN_OPEN: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fКейс уже открывается, пожалуйста, подождите
+  NO_CASES: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fУ вас нету этих кейсов
+  COMMAND_SETCASE_SUCESS: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВы успешно установили кейс по направлению вращения {direction}
+  CASE_IS_OPEN: §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fКейс уже открывает кто-то другой
+  CASE_GET:
+  - §x§F§F§6§C§5§0§lК§x§F§F§6§6§4§5§lе§x§F§F§5§F§3§A§lй§x§F§F§5§9§2§E§lс§x§F§F§5§2§2§3§lы
+    &8| &fВам было выдано {0} &fкейсов типа {1}
+CASES:
+  winiks:
+    OPEN_MESSAGES:
+    - ''
+    LEVEL_GROUPS:
+      ENABLE: false
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.4
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      '10':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l10 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c10 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 10
+        CHANCE: 30
+      '30':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l30 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c30 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 30
+        CHANCE: 30
+      '45':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l45 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c45 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 45
+        CHANCE: 30
+      '60':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l60 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c60 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 60
+        CHANCE: 30
+      '80':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l80 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c80 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 80
+        CHANCE: 70
+      '100':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l100 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c100 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 100
+        CHANCE: 60
+      '150':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l150 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c150 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 150
+        CHANCE: 5
+      '300':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l300 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c300 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 300
+        CHANCE: 5
+      '500':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l500 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c500 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 500
+        CHANCE: 5
+      '1000':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l1000 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c1000 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 1000
+        CHANCE: 1
+      '4000':
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&x&F&F&0&0&0&0&l4000 &r&rꐃ'
+        COMMANDS:
+        - bc; &c&l   Кейс с виниками
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c4000 &r&rꐃ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;p give {player} 4000
+        CHANCE: 0
+  donate:
+    OPEN_MESSAGES:
+    - ''
+    LEVEL_GROUPS:
+      ENABLE: false
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.4
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      dragon:
+        ID: orange_shulker_box
+        TYPE: GROUP
+        TITLE: §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ
+        COMMANDS:
+        - bc; &c&l   Кейс с донатом
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cдонат §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;lp user {player} parent add dragon
+        CHANCE: 50
+      king:
+        ID: orange_shulker_box
+        TYPE: GROUP
+        TITLE: §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ
+        COMMANDS:
+        - bc; &c&l   Кейс с донатом
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cдонат §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;lp user {player} parent add king
+        CHANCE: 40
+      lord:
+        ID: orange_shulker_box
+        TYPE: GROUP
+        TITLE: §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ
+        COMMANDS:
+        - bc; &c&l   Кейс с донатом
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cдонат §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;lp user {player} parent add lord
+        CHANCE: 30
+      summer:
+        ID: yellow_shulker_box
+        TYPE: GROUP
+        TITLE: §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ
+        COMMANDS:
+        - bc; &c&l   Кейс с донатом
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cдонат §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;lp user {player} parent add summer
+        CHANCE: 1
+      winner:
+        ID: yellow_shulker_box
+        TYPE: GROUP
+        TITLE: §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ
+        COMMANDS:
+        - bc; &c&l   Кейс с донатом
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cдонат §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;lp user {player} parent add winner
+        CHANCE: 0
+      sponsor:
+        ID: magenta_shulker_box
+        TYPE: GROUP
+        TITLE: §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ
+        COMMANDS:
+        - bc; &c&l   Кейс с донатом
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cдонат §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;lp user {player} parent add sponsor
+        CHANCE: 0
+  tituls:
+    OPEN_MESSAGES:
+    - ''
+    LEVEL_GROUPS:
+      ENABLE: false
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.4
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      stasgei:
+        ID: orange_shulker_box
+        TYPE: GROUP
+        TITLE: '&x&3&A&D&B&1&A&lС&x&3&3&D&1&1&7&lт&x&3&0&C&C&1&6&lа&x&2&D&C&6&1&4&lс
+          &x&1&F&B&2&0&F&lг&x&1&8&A&8&0&C&lе&x&0&B&9&3&0&6&lй'
+        COMMANDS:
+        - bc; &c&l   Кейс с титулами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cтитул &x&3&A&D&B&1&A&lС&x&3&3&D&1&1&7&lт&x&3&0&C&C&1&6&lа&x&2&D&C&6&1&4&lс
+          &x&1&F&B&2&0&F&lг&x&1&8&A&8&0&C&lе&x&0&B&9&3&0&6&lй
+        - bc; &c༅ &fПолучить титул можно купив его на сайте ➣ &c&lWinWorld.pw
+        - bc; &c
+        - console;lp user {player} permission set orine.title.sigma
+        CHANCE: 5
+      leto:
+        ID: red_shulker_box
+        TYPE: GROUP
+        TITLE: '&x&F&A&E&B&0&0&lЛ&x&E&1&C&F&0&9&lе&x&B&0&9&6&1&C&lт&x&B&0&9&6&1&C&lо'
+        COMMANDS:
+        - bc; &c&l   Кейс с титулами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cтитул &x&F&A&E&B&0&0&lЛ&x&E&1&C&F&0&9&lе&x&B&0&9&6&1&C&lт&x&B&0&9&6&1&C&lо
+        - bc; &c༅ &fПолучить титул можно купив его на сайте ➣ &c&lWinWorld.pw
+        - bc; &c
+        - console;lp user {player} permission set orine.title.leto
+        CHANCE: 5
+      sosal:
+        ID: light_blue_shulker_box
+        TYPE: GROUP
+        TITLE: '&#00CDFA&lС&#03C3E9&lо&#06B9D8&lс&#0AAFC7&lа&#0DA5B6&lл&#109BA5&l?'
+        COMMANDS:
+        - bc; &c&l   Кейс с титулами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cтитул &#00CDFA&lС&#03C3E9&lо&#06B9D8&lс&#0AAFC7&lа&#0DA5B6&lл&#109BA5&l?
+        - bc; &c༅ &fПолучить титул можно купив его на сайте ➣ &c&lWinWorld.pw
+        - bc; &c
+        - console;lp user {player} permission set orine.title.sosal?
+        CHANCE: 5
+      ww:
+        ID: light_blue_shulker_box
+        TYPE: GROUP
+        TITLE: '&#FA00E7&lW&#B01CAA&lW'
+        COMMANDS:
+        - bc; &c&l   Кейс с титулами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &cтитул &#FA00E7&lW&#B01CAA&lW
+        - bc; &c༅ &fПолучить титул можно купив его на сайте ➣ &c&lWinWorld.pw
+        - bc; &c
+        - console;lp user {player} permission set orine.title.ww
+        CHANCE: 5
+  kits:
+    OPEN_MESSAGES:
+    - ''
+    LEVEL_GROUPS:
+      ENABLE: false
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.4
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 11.5
+      PARTICLES_SPEED: 8
+    ITEMS:
+      dragon:
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&c&lКит §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ'
+        COMMANDS:
+        - bc; &c&l   Кейс с китами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c&lКит §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;kit dragon {player}
+        CHANCE: 30
+      king:
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&c&lКит §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ'
+        COMMANDS:
+        - bc; &c&l   Кейс с китами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c&lКит §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;kit king {player}
+        CHANCE: 30
+      lord:
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&c&lКит §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ'
+        COMMANDS:
+        - bc; &c&l   Кейс с китами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c&lКит §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;kit lord {player}
+        CHANCE: 30
+      summer:
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&c&lКит §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ'
+        COMMANDS:
+        - bc; &c&l   Кейс с китами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c&lКит §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;kit summer {player}
+        CHANCE: 30
+      winner:
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&c&lКит §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ'
+        COMMANDS:
+        - bc; &c&l   Кейс с китами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c&lКит §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;kit winner {player}
+        CHANCE: 70
+      sponsor:
+        ID: DIAMOND
+        TYPE: GROUP
+        TITLE: '&c&lКит §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ'
+        COMMANDS:
+        - bc; &c&l   Кейс с китами
+        - bc; &c༅ &fИгрок &c&l{player} &fвыиграл &c&lКит §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ
+        - 'bc; &c༅ &fПокупка кейсов на сайте: &c&lWinWorld.pw'
+        - bc; &c
+        - console;kit sponsor {player}
+        CHANCE: 60
+BACKEND: sqlite
+MYSQL:
+  HOST: localhost
+  USER: root
+  PASSWORD: ''
+  DATABASE: moon
+  PORT: 3306
+CASES_LOCATIONS:
+- spawn;18;103;33;z
+- spawn;26;103;33;z

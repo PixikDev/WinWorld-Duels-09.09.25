@@ -1,0 +1,12 @@
+enabled: true
+webhook: "https://discord.com/api/webhooks/1390075811658203206/0PDTnTaf-kDFYZjsxvszJXB_lURRLBZLucbvKPGuBFuRIvUIqegsw2OI19L8AvZoluAH"
+embed-title: "**Lightning Alert**"
+embed-color: "#00FFFF"
+violation-content:
+    - "**Игрок**: %player%"
+    - "**Причина вызова**: %check%"
+    - "**Violations**: %violations%"
+    - "**Версия**: %version%"
+    - "**Информация клиента**: %brand%"
+    - "**Пинг**: %ping%"
+    - "**ТПС**: %tps%"

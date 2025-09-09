@@ -1,0 +1,100 @@
+Name: draculashar
+Cooldown: 0
+Permission: nKits.kits.draculashar
+Order: 0
+FirstTimeJoinKit: false
+OneTimeUse: false
+Inventory:
+  Main:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Голова
+        Дракулы"}],"text":""}'
+      lore:
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Вампиризм"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второстепенной руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"+8
+        Максимальное здоровье"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"+4
+        Броня"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"+1.5
+        Урон"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 8.0
+          name: minecraft:generic.max_health
+          slot: OFF_HAND
+          uuid: ed500020-d55e-43b0-a5d5-a81e8a6ab1d7
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.5
+          name: minecraft:generic.attack_damage
+          slot: OFF_HAND
+          uuid: 90eb5738-1b91-43ff-85d5-dbea64233353
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          name: minecraft:generic.armor
+          slot: OFF_HAND
+          uuid: 905f2f5d-5745-4e93-a845-ee6530eac03d
+          operation: 0
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      internal: H4sIAAAAAAAA/1WRUY7TMBCGXWCl3cABeOGBGzTbFiHBIrlJN3F3Y5PUzW78gpLUTZ3YTdUkbeID8MwbJ+AQcAmuRAJCiKcZzfz6ZvT/BgBPwcuYf+L7dBfva8X39buOV3V5lGULABgZ4MWqaKT8eCy3QnIDGH134Mda8OoKXNa8rZsjr4xBewkuwlg2fHTg5zJD1nIcP5gynQS75BEKZJeZR6NrrOEZ00Xr2cXUs853yIIidZcnpmTF1rJAAr5BFjKjPO0itZ55DhNRno2JgwWxbwWjeOc5ocQKS+KsNbNQZQmYof28S67ZIXFCEvV3/3CWbjJZNmz1VxNI7gZmqkL9e+9Ww/3hV7oaS/L/bGCGXWKhjAgoYjcYp3Z5up/8Y9wr85CoME/VrdpYs4Y9+qeNE043btix1duOUbmL9DyPNDRZvu6IDU2PzhWhi94H1DI7nRIbzTANc5xn2qNBTuyixXpeMJpp/OBrZnstzv0zzqHueQJlg7cw2/p9dcd3W//mBoDn4Ana9CE8S7///PBl9P7Vt9efk6+LH3Uf8EUly7oaEgK/AOBSldLxAQAA
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  Armor:
+  - null
+  - null
+  - null
+  - null

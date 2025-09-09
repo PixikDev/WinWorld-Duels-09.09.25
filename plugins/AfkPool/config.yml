@@ -1,0 +1,26 @@
+subtitle: 'ᴡɪɴᴡᴏʀʟᴅ | Вы получили награду!'
+entering-title: '&c&lᴡɪɴᴡᴏʀʟᴅ &8| &fВы вошли в АФК зону!'
+exiting-title: '&c&lᴡɪɴᴡᴏʀʟᴅ &8| &fВы покинули АФК зону!'
+
+commands:
+  command1:
+    region-name: 'afkzona'
+    interval: 6000
+    command: 'p give %p 50'
+    title: '&c&lᴡɪɴᴡᴏʀʟᴅ &8| &fВы получили 50 виников!'
+    enabled: true
+    min: 5
+    max: 5
+    multiplier: 2.0
+  command2:
+    region-name: '9293239293238299'
+    interval: 12000
+    command: 'give %p gold_ingot %m'
+    title: '&6You received %m gold ingots!'
+    enabled: false
+    min: 5
+    max: 10
+    multiplier: 1.5
+  # Add more commands as needed
+
+# love from @kmaba, contact me on discord if you need any help

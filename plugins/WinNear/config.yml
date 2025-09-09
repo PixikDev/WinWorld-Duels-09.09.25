@@ -1,0 +1,37 @@
+# Права
+# - near.usage.position - использование /nearposition
+# - near.invisibility - видить в неаре игроков в невидимости
+# - near.reload - перезагружать плагин /near reload
+# - near.hide - использование /nearhide
+# - near.usage - использование /near
+# - BoxNear100 и т.д
+
+DIRS:
+  straight: §c§l⇑ §fблоков §cВперёд
+  left: §c§l⇐ §fблоков §cВлево
+  right: §c§l⇒ §fблоков §cНаправо
+  back: §c§l⇓ §fблоков §cНазад
+  straightLeft: §c§l⇖ §fблоков §cНемного Влево
+  straightRight: §c§l⇗ §fблоков §cНемного Направо
+  backLeft: §c§l⇙ §fблоков §cНалево Немного Назад
+  backRight: §c§l⇘ §fблоков §cНаправо Немного Назад
+TooManyPlayers: |-
+  &6Игроки рядом:
+  §7Слишком много игроков рядом.
+MaxPlayers: 20
+PlayerMessage: §c§l* §r§f%PlayerName% &c%Distance% &7
+Empty: '{next}&7Вы одни...'
+NearMessage: '&cИгроки рядом:'
+NoPerm: '&cУ вас нет прав!'
+position: '&fX:&6%X% &fY:&6%Y% &fZ:&6%Z% {next}'
+gamemode3: false
+invisibility: false
+perms:
+  fNear100: 100
+  fNear200: 200
+  fNearr300: 300
+  fNear400: 400
+  fNear500: 500
+  fNear600: 600
+Exception:
+- Пусто...

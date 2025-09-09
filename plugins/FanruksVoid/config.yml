@@ -1,0 +1,9 @@
+worldName: spawn
+triggerHeight: -50
+teleportLocation:
+  x: 0.5
+  y: 101.0
+  z: 0.5
+teleportRotation:
+  yaw: 90.24
+  pitch: 0.098

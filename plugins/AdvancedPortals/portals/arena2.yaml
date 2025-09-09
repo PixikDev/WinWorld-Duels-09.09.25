@@ -1,0 +1,17 @@
+args:
+  name:
+  - arena2
+  destination:
+  - arena
+  triggerblock:
+  - END_PORTAL
+maxLoc:
+  posX: 17
+  posY: 99
+  posZ: 2
+  worldName: spawn
+minLoc:
+  posX: 13
+  posY: 99
+  posZ: -2
+  worldName: spawn

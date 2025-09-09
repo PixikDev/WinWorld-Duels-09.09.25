@@ -1,0 +1,92 @@
+Name: vesna
+Cooldown: 500
+Permission: nKits.kits.vesna
+Order: 0
+FirstTimeJoinKit: false
+OneTimeUse: false
+Inventory:
+  Main:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"§3§lШар Весны"}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.15
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: e7522d4d-b2c0-426d-a5c7-f45aba99dedf
+          operation: 1
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 5.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: b43954ef-4c4c-4950-9f00-e58dd43511f1
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: 195a00eb-6e7d-4d73-88a2-8e46ee0fbb31
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 8.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: e85bfdbd-f635-4138-8958-a17cfe505488
+          operation: 0
+      internal: H4sIAAAAAAAA/02PTU6DQBiGP402FT2GBxiLxXRhYhGkQwpoC1Nmdv2ZCtOZSijIT/Q2HsGtd3HfS8jS3fvkeTavBqDB1XxXSvmcv21TyTXQupXxvEj54QL6Ba+LMucHDQBO+nBOlrLk8M0bF7E4QZvYlesGGx2HcyQDLLI7vCfN6hEbWHV+MjamzehfOyyWi6Gkupuw/Uu5UgRN9Znkk9nNWkXvzKIDGr42dBHVQWhXgeWrwLL1wKHIE1HFBJF+60vfGleB85R61u6WCVMyJ6ppayYsJMpXts4EHnihN/BaU7DUHW1jdA9wCad40x05++hx8vvz0Pu6zj4L43gE+AMs+S4oCgEAAA==
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  Armor:
+  - null
+  - null
+  - null
+  - null

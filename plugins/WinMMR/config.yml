@@ -1,0 +1,6 @@
+minimum-mmr: 50
+start-mmr: 100
+points-for-kill: 5
+top-mmr: "&f%name%&6: &c%mmr% MMR"
+death-message: "&c&lFFA &8» &fК сожалению вы &cумерли и &cпотеряли &61 MMR&f"
+kill-message: "&c&lFFA &8» &fВы убили &6%name%&f и получили &61 MMR&f"

@@ -1,0 +1,35 @@
+location: spawn:0.472:106.000:-8.533
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fТоп онлайн на сервере §x§F§F§6§C§5§0§lꜰ§x§F§F§6§7§4§7§lꜰ§x§F§F§6§2§3§E§lᴀ
+      §x§F§F§5§7§2§C§l#§x§F§F§5§2§2§3§l1'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '<#FF6C50>#1 &f%ajlb_lb_statistic_time_played_1_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_1_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#2 &f%ajlb_lb_statistic_time_played_2_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_2_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#3 &f%ajlb_lb_statistic_time_played_3_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_3_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#4 &f%ajlb_lb_statistic_time_played_4_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_4_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#5 &f%ajlb_lb_statistic_time_played_5_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_5_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#6 &f%ajlb_lb_statistic_time_played_6_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_6_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#7 &f%ajlb_lb_statistic_time_played_7_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_7_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#8 &f%ajlb_lb_statistic_time_played_8_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_8_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#9 &f%ajlb_lb_statistic_time_played_9_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_9_alltime_value%</#FF6C50>'
+    height: 0.3
+  - content: '<#FF6C50>#10 &f%ajlb_lb_statistic_time_played_10_alltime_name%&6: <#FF6C50>%ajlb_lb_statistic_time_played_10_alltime_value%</#FF6C50>'
+    height: 0.3
+  actions: {}

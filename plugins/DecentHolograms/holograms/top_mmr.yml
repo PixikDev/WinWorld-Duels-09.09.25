@@ -1,0 +1,34 @@
+location: spawn:16.524:105.000:-14.473
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fТоп MMR на сервере &x&F&F&6&C&5&0&lꜰ&x&F&F&6&7&4&7&lꜰ&x&F&F&6&2&3&E&lᴀ &x&F&F&5&7&2&C&l#&x&F&F&5&2&2&3&l1'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&c#1 &r%winmmr_mmr_top_1%'
+    height: 0.3
+  - content: '&c#2 &r%winmmr_mmr_top_2%'
+    height: 0.3
+  - content: '&c#3 &r%winmmr_mmr_top_3%'
+    height: 0.3
+  - content: '&c#4 &r%winmmr_mmr_top_4%'
+    height: 0.3
+  - content: '&c#5 &r%winmmr_mmr_top_5%'
+    height: 0.3
+  - content: '&c#6 &r%winmmr_mmr_top_6%'
+    height: 0.3
+  - content: '&c#7 &r%winmmr_mmr_top_7%'
+    height: 0.3
+  - content: '&c#8 &r%winmmr_mmr_top_8%'
+    height: 0.3
+  - content: '&c#9 &r%winmmr_mmr_top_9%'
+    height: 0.3
+  - content: '&c#10 &r%winmmr_mmr_top_10%'
+    height: 0.3
+  actions: {}

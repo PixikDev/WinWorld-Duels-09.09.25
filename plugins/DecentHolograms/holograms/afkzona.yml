@@ -1,0 +1,20 @@
+location: spawn:52.683:102.805:7.442
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&cАфк Зона'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&fНаходясь в данной афк зоне'
+    height: 0.3
+  - content: '&fВы получите &c50 &fвиников за каждые 5 минут в афк зоне'
+    height: 0.3
+  actions: {}

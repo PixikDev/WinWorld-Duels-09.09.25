@@ -1,0 +1,58 @@
+location: spawn:6.440:107.000:0.502
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#FF6C50&lД&#FF6A4D&lо&#FF6849&lн&#FF6646&lа&#FF6442&lт&#FF623F&lы &#FF5E38&lс&#FF5C34&lе&#FF5A31&lр&#FF582D&lв&#FF562A&lе&#FF5426&lр&#FF5223&lа'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&#FF6C50Ц&#FF6A4Dе&#FF684Aн&#FF6646ы &#FF6340н&#FF613Dа &#FF5D36д&#FF5B33о&#FF5930н&#FF582Dа&#FF5629т&#FF5426ы&#FF5223:'
+    height: 0.3
+  - content: §x§0§0§F§F§0§0§lᴅ§x§0§0§E§F§0§0§lʀ§x§0§0§D§F§0§0§lᴀ§x§0§0§D§0§0§0§lɢ§x§0§0§C§0§0§0§lᴏ§x§0§0§B§0§0§0§lɴ
+      &f- &f99р (навсегда)
+    height: 0.3
+  - content: §x§F§F§F§0§0§0§lᴋ§x§E§C§D§E§0§0§lɪ§x§D§A§C§D§0§0§lɴ§x§C§7§B§B§0§0§lɢ
+      &f- &f150р (навсегда)
+    height: 0.3
+  - content: §x§F§F§8§8§0§0§lʟ§x§E§C§7§E§0§0§lᴏ§x§D§8§7§3§0§0§lʀ§x§C§5§6§9§0§0§lᴅ
+      &f- &f199р (навсегда)
+    height: 0.3
+  - content: §x§F§F§C§D§5§0§ls§x§F§F§C§D§4§1§lᴜ§x§F§F§C§E§3§2§lᴍ§x§F§F§C§E§2§3§lᴍ§x§F§F§C§E§2§3§lᴇ§x§F§F§C§E§2§3§lʀ
+      &f- &f500р (навсегда)
+    height: 0.3
+  - content: §x§E§E§F§F§0§0§lᴡ§x§E§F§F§F§0§E§lɪ§x§F§0§F§F§1§C§lɴ§x§F§1§F§F§2§B§lɴ§x§F§2§F§F§3§9§lᴇ§x§F§3§F§F§4§7§lʀ
+      &f- &f700р (навсегда)
+    height: 0.3
+  - content: §x§0§0§F§F§0§0§ls§x§1§2§F§F§1§2§lᴘ§x§2§4§F§F§2§4§lᴏ§x§3§6§F§F§3§6§lɴ§x§4§8§F§F§4§8§ls§x§5§A§F§F§5§A§lᴏ§x§6§C§F§F§6§C§lʀ
+      &f- &f999р (навсегда)
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&#FF6C50Ц&#FF6A4Dе&#FF6849н&#FF6646ы &#FF623Fн&#FF603Bа &#FF5C34к&#FF5A31е&#FF582Dй&#FF562Aс&#FF5426ы&#FF5223:'
+    height: 0.3
+  - content: '&#FF6C50&l1 &#FF694A&lК&#FF6747&lе&#FF6544&lй&#FF6341&lс &#FF603B&lс
+      &#FF5C35&lд&#FF5B32&lо&#FF592F&lн&#FF572C&lа&#FF5529&lт&#FF5426&lо&#FF5223&lм
+      &f- &f40р'
+    height: 0.3
+  - content: '&#FF6C50&l1 &#FF694A&lК&#FF6748&lе&#FF6645&lй&#FF6442&lс &#FF613C&lс
+      &#FF5D37&lв&#FF5C34&lи&#FF5A31&lн&#FF592E&lи&#FF572B&lк&#FF5529&lа&#FF5426&lм&#FF5223&lи&f-
+      &f54р'
+    height: 0.3
+  - content: '&#FF6C50&l1 &#FF684A&lК&#FF6646&lе&#FF6543&lй&#FF6340&lс &#FF5F3A&lс
+      &#FF5B33&lк&#FF5930&lи&#FF582D&lт&#FF5629&lа&#FF5426&lм&#FF5223&lи&f- &f54р'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&#FF6C50&lП&#FF6A4D&lо&#FF694A&lк&#FF6748&lу&#FF6645&lп&#FF6442&lк&#FF623F&lа
+      &#FF5F3A&lн&#FF5D37&lа &#FF5A31&lс&#FF592E&lа&#FF572B&lй&#FF5529&lт&#FF5426&lе&f-
+      &#FF6C50&lW&#FF694C&li&#FF6747&ln&#FF6443&lW&#FF623E&lo&#FF5F3A&lr&#FF5C35&ll&#FF5A31&ld&#FF572C&l.&#FF5528&lp&#FF5223&lw'
+    height: 0.3
+  - content: '#ICON: CYAN_GLAZED_TERRACOTTA'
+    height: 0.7500000238418579
+    facing: 50.0
+  actions: {}

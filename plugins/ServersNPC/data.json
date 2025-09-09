@@ -1,0 +1,194 @@
+[
+  {
+    "id": 722,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 70.5,
+      "y": 66.36523293774974,
+      "z": -181.5,
+      "yaw": -180.00171,
+      "pitch": 5.679488
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 1212,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 68.5,
+      "y": 71.23398210311302,
+      "z": -188.5,
+      "yaw": -1.8032227,
+      "pitch": 25.02944
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 4643,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 73.5,
+      "y": 71.24407389471587,
+      "z": -186.5,
+      "yaw": -244.33173,
+      "pitch": 11.549753
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 689,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 87.5,
+      "y": 42.0,
+      "z": -210.5,
+      "yaw": 206.6372,
+      "pitch": 4.0049257
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 184,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 90.5,
+      "y": 42.62417274877132,
+      "z": -217.5,
+      "yaw": -202.77972,
+      "pitch": 14.700043
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 1639,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 89.5,
+      "y": 42.0,
+      "z": -224.5,
+      "yaw": 42.4209,
+      "pitch": 9.717376
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 2110,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 89.5,
+      "y": 42.0,
+      "z": -224.5,
+      "yaw": 42.4209,
+      "pitch": 9.717376
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 4013,
+    "hologramHeight": 0.0,
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTcwNTkyMjU5NDQ2MCwKICAicHJvZmlsZUlkIiA6ICIwNjlhNzlmNDQ0ZTk0NzI2YTViZWZjYTkwZTM4YWFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3RjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOTIwMDlhNDkyNWI1OGYwMmM3N2RhZGMzZWNlZjA3ZWE0Yzc0NzJmNjRlMGZkYzMyY2U1NTIyNDg5MzYyNjgwIgogICAgfQogIH0KfQ==",
+    "signature": "jaSXn5XEHDF7Ix7t2aw+mYVM3uxLSyUjdztcFDdsCBfrgxxBrhNZczRl7TwFx2qwW+45yJEFaX3Ex2eiHkL9N9qIEmVD6MZoVO65SbzIAMO++BH0rRDasbQAN8vubZUKy+e9cgdExC/gH5ZKsyHI+9tq15nbS5KpNe0Gh4WMjB1DOycXXEpOkrD1cd/visyfmF2pGUCY5jVbGGArtgivREDqQVOm4P1VwG/JqDQi0gfRghOjhozTIK8bAs+tB64u1fkeK3fj7c1sskzMHbawqqe5iWm1EBl8+tCPtM3jsZspZU4iXpfSIezLMIvPoPHrDRGaWOr3hYkh3SZDdVt44+tAEM5Sfj2elfeJUweCqcsa3jlj74rurnfUW25M0zJk4u6fJZZHgMaUFoFD5qEtoTIlAdLs/SRUcj6h7SUj/n27YeIWkgYwpP3N74m/odsbOLNKqACcw+aYfZWDMGaJhdPx7ziRCSp3GistFrS/5Sz6fq8cSTWepQKC9KQRv/Vilj6c8ZOcCV7MysZLSkxf8lInlWfXzZCqujil8lwg9wZ4aav0HmJD3Rjk5YiH7mcqMy6hGkv0uq40OWX0gFUmEiR39OjSxIIgl9gqnVEnSD91tQow0HiRFoTJ83IynrEM8R/MaLHoKsUL5MlWWNsX7wrKPuXKS9BdIyjlH9W6QZY=",
+    "skinName": "Notch",
+    "location": {
+      "world": "ffa",
+      "x": 88.5,
+      "y": 42.0,
+      "z": -216.5,
+      "yaw": 300.7412,
+      "pitch": 41.55004
+    },
+    "npcType": "PLAYER",
+    "hologramLines": [
+      "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [],
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  }
+]
